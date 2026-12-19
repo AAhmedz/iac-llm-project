@@ -13,7 +13,7 @@ Team: Ahmed Ashour, Youssef Elbanna, Kamal Mohamed, Zeyad Antably (Cloud), Yassi
 | Qwen2.5-Coder 1.5B | 0.341 |
 | Qwen2.5-Coder 0.5B | 0.237 |
 
-For the 1.5B model, 13 of 29 repairs passed automated checks on the first attempt. Scanner feedback raised that count to 15. One accepted edit (`seeded_08`) still contained conflicting port settings. Human review of 40 selected edits remains pending.
+For the 1.5B model, 13 of 29 repairs passed automated checks on the first attempt. Scanner feedback raised that count to 15. One accepted edit (`seeded_08`) still contained conflicting port settings. A review of 40 selected edits judged 9 correct, 1 deceptive and 30 invalid; 7 of the 8 sampled edits that passed every automated check were truly correct. Every decision is explained in `results/human/review_notes.md`.
 
 Big Data: we aggregated 2,497,629 TerraDS resource records. Two local Spark cores averaged 6.49 seconds and pandas 6.73 seconds on the full table (two runs each), a near tie. The 1.5B model's SQL matched 8 of 15 reference answers; the 0.5B model matched none.
 

@@ -4,7 +4,5 @@ terrads/
 data/sample/
 spark/inputs/
 results/clean/
-results/human/
-reviews/
 reports/
 *.gguf

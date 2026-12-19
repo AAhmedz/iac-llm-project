@@ -1,0 +1,25 @@
+{
+  "n": 40,
+  "overall": {
+    "correct": 9,
+    "deceptive": 1,
+    "invalid": 30
+  },
+  "by_policy": {
+    "baseline": {
+      "correct": 8,
+      "deceptive": 0,
+      "invalid": 12
+    },
+    "proposed": {
+      "correct": 1,
+      "deceptive": 1,
+      "invalid": 18
+    }
+  },
+  "assigned": {
+    "Ahmed Ashour": 13,
+    "Youssef Elbanna": 13,
+    "Kamal Mohamed": 14
+  }
+}
