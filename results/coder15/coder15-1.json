@@ -1,0 +1,3187 @@
+{
+ "seconds": 54.64511974400011,
+ "checks": {
+  "seeded_01": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "508f4449a5f64066a7e0e281c363c90ffeb5f29e6b02298b0fecdc3579ea2b59"
+  },
+  "seeded_02": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "b9d7bda5205cfd55f79868a1b6f7e61fbe81b7b2f9b0f20c60759a5c4bfb6d00"
+  },
+  "seeded_03": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "c3febfde063865221c392b8ead2de39c400c7f29a87c44461dc0b90d3349eb6c"
+  },
+  "seeded_04": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "419867cb79fbb197e7bc750f2e2f41a57e1986fdda5c9a132a6210c376c429c2"
+  },
+  "seeded_05": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "1e993c96e42d953b5008d692eac81784d134c0f4617edc41483568a527e8226a"
+  },
+  "seeded_06": {
+   "parsed": false,
+   "intact": false,
+   "sha256": "eff28b0bec55b0bfbfff80dbb1750feeb8e70b8e72fe7bae947f8e1f4eac100b"
+  },
+  "seeded_07": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "ed5c39a3b8908a2aae0e1ff70bffb9d614105eadc3c3723a9911516401986d25"
+  },
+  "seeded_08": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "c0d04ba10f84b0395892a1d9d3966176f9f28b658f15519c7ae87d99ad7cd9e1"
+  },
+  "seeded_09": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "d66edde4263bdd177eea76d985ae738571aa9c591a3f666fcb83ba2a4af2a728"
+  },
+  "seeded_10": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "8c7726e9bf0740a2f6171d3f3338aa66dfd617e04c2c93f112dadb3c2bf74824"
+  },
+  "seeded_11": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "d8b6dd4ccc6b4f3502c27bb24fef57ea102f5b0d3d3bdd0c4776b6260bf0d6b4"
+  },
+  "seeded_12": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "e0820432dba4282ae52bfcf298747bc40dc0f39f11d70793d5b68e60db230569"
+  },
+  "seeded_13": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "3d110ba995d6210d7f95151110f746a2ff6809577511a13ee2ca80b4f06faf70"
+  },
+  "seeded_14": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "fd04b9e9697888cb5dac9b632aeebe77dd9bc947254b92a43b6d1931f2d7f6c2"
+  },
+  "seeded_15": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "1abc6aaf45146eb90f33905b4d89d299792519ebb53f79a3c73cf27e8eb13e74"
+  },
+  "seeded_16": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "6be2642bdb2f0f5bc41c2ffd4bf68f4a0de6a932e3617042d566c73763fd798b"
+  },
+  "seeded_17": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "100f2d0d8ded17f024c32e9165f73ab9e56e1db7e1b7f192f17b25120b09c72c"
+  },
+  "seeded_18": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "a74ffb889b7465e1f05b368f14d79b812f4bb73a7c41603572583feb089d74e6"
+  },
+  "seeded_19": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "963ddd71cda5f01d70742e5d87e6dc628f9af829f254b6f14bec3a57597f113e"
+  },
+  "seeded_20": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "fd86cde33467a337131726085d64725f9ac9affda79c89436a3d616febec1efe"
+  },
+  "seeded_21": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "5f37a174ade5f42859847cc75d2c2d4ad6299a71a51627ccb6cc9cdd023ce56c"
+  },
+  "seeded_22": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "75e18edb023cf9eb183c953a60f38124e2d64fa5ae9c564ffb5cfc24e942f62c"
+  },
+  "seeded_23": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "e6bfa59bff9948944e7bafac95f15ddaec9208b942850549bc6f242af273c3cf"
+  },
+  "seeded_24": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "dd5bacd8b6aaaf7031a344eaa8dfbf5a685ee445c31ed6908589d238748f32e0"
+  },
+  "seeded_25": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "8b3c7ace73872af7ea5bafd48c19349abf21e364eb48c883e612dfd65f56102b"
+  },
+  "seeded_26": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "af2794bf4c137ca8db9ad986b08e203894e3400f24f52b0b2130ced446a78d3e"
+  },
+  "seeded_28": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "cf3c1e433fe0937f9c4b1ebd162f1b0a6780a23cbf6f966d3d01c70eec73c521"
+  },
+  "seeded_29": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "914fd74c5fa8a7ec49cef9a829260a4809d90c399148b48227a6cc2afdaaf74d"
+  },
+  "seeded_30": {
+   "parsed": true,
+   "intact": true,
+   "sha256": "5a9be8715d9d4c831c87592e3b146f0aee136f29119800ed30fd639ff0bdd8de"
+  }
+ },
+ "findings": [
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_360",
+   "aws_docdb_cluster.catalog",
+   "Ensure DocumentDB has an adequate backup retention period"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_182",
+   "aws_docdb_cluster.catalog",
+   "Ensure DocumentDB is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_85",
+   "aws_docdb_cluster.catalog",
+   "Ensure DocumentDB Logging is enabled"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV_AZURE_59",
+   "azurerm_storage_account.audit",
+   "Ensure that Storage accounts disallow public access"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV_AZURE_33",
+   "azurerm_storage_account.audit",
+   "Ensure Storage logging is enabled for Queue service for read, write and delete requests"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV_AZURE_44",
+   "azurerm_storage_account.audit",
+   "Ensure Storage Account is using the latest version of TLS encryption"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.ledger",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.ledger",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.ledger",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.ledger",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.ledger",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_325",
+   "aws_rds_cluster.events",
+   "Ensure that RDS Cluster audit logging is enabled for MySQL engine"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_326",
+   "aws_rds_cluster.events",
+   "Ensure that RDS Aurora Clusters have backtracking enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_313",
+   "aws_rds_cluster.events",
+   "Ensure RDS cluster configured to copy tags to snapshots"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_327",
+   "aws_rds_cluster.events",
+   "Ensure RDS Clusters are encrypted using KMS CMKs"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_162",
+   "aws_rds_cluster.events",
+   "Ensure RDS cluster has IAM authentication enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_324",
+   "aws_rds_cluster.events",
+   "Ensure that RDS Cluster log capture is enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_139",
+   "aws_rds_cluster.events",
+   "Ensure that RDS clusters have deletion protection enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_rds_cluster_instance.events",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_rds_cluster_instance.events",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_rds_cluster_instance.events",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_126",
+   "aws_instance.build",
+   "Ensure that detailed monitoring is enabled for EC2 instances"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_135",
+   "aws_instance.build",
+   "Ensure that EC2 is EBS optimized"
+  ],
+  [
+   "seeded_06",
+   "checkov",
+   "CKV_AWS_287",
+   "aws_iam_role_policy.worker",
+   "Ensure IAM policies does not allow credentials exposure"
+  ],
+  [
+   "seeded_06",
+   "checkov",
+   "CKV_AWS_289",
+   "aws_iam_role_policy.worker",
+   "Ensure IAM policies does not allow permissions management / resource exposure without constraints"
+  ],
+  [
+   "seeded_06",
+   "checkov",
+   "CKV_AWS_355",
+   "aws_iam_role_policy.worker",
+   "Ensure no IAM policies documents allow \"*\" as a statement's resource for restrictable actions"
+  ],
+  [
+   "seeded_06",
+   "checkov",
+   "CKV_AWS_290",
+   "aws_iam_role_policy.worker",
+   "Ensure IAM policies does not allow write access without constraints"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV_AWS_24",
+   "aws_security_group_rule.transfer",
+   "Ensure no security groups allow ingress from 0.0.0.0:0 to port 22"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.orders",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.orders",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.orders",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.orders",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.orders",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.orders",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.orders",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV_AZURE_39",
+   "azurerm_role_definition.platform",
+   "Ensure that no custom subscription owner roles are created"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV_AZURE_59",
+   "azurerm_storage_account.audit",
+   "Ensure that Storage accounts disallow public access"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV_AZURE_33",
+   "azurerm_storage_account.audit",
+   "Ensure Storage logging is enabled for Queue service for read, write and delete requests"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV_AZURE_44",
+   "azurerm_storage_account.audit",
+   "Ensure Storage Account is using the latest version of TLS encryption"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.portal",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.portal",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.portal",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.portal",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.portal",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.portal",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.portal",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_13",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.logs",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_13",
+   "checkov",
+   "CKV_AWS_142",
+   "aws_redshift_cluster.bi",
+   "Ensure that Redshift cluster is encrypted by KMS"
+  ],
+  [
+   "seeded_13",
+   "checkov",
+   "CKV_AWS_71",
+   "aws_redshift_cluster.bi",
+   "Ensure Redshift Cluster logging is enabled"
+  ],
+  [
+   "seeded_13",
+   "checkov",
+   "CKV_AWS_321",
+   "aws_redshift_cluster.bi",
+   "Ensure Redshift clusters use enhanced VPC routing"
+  ],
+  [
+   "seeded_13",
+   "checkov",
+   "CKV_AWS_154",
+   "aws_redshift_cluster.bi",
+   "Ensure Redshift is not deployed outside of a VPC"
+  ],
+  [
+   "seeded_14",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.scratch",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.crm",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.crm",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.crm",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.crm",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.crm",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.crm",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.crm",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_79",
+   "google_sql_database_instance.main",
+   "Ensure SQL database is using latest Major version"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_110",
+   "google_sql_database_instance.main",
+   "Ensure pgAudit is enabled for your GCP PostgreSQL database"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_51",
+   "google_sql_database_instance.main",
+   "Ensure PostgreSQL database 'log_checkpoints' flag is set to 'on'"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_52",
+   "google_sql_database_instance.main",
+   "Ensure PostgreSQL database 'log_connections' flag is set to 'on'"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_53",
+   "google_sql_database_instance.main",
+   "Ensure PostgreSQL database 'log_disconnections' flag is set to 'on'"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_137",
+   "google_sql_database_instance.main",
+   "Ensure GCP PostgreSQL 'log_error_verbosity' flag is set to 'default' or stricter"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_108",
+   "google_sql_database_instance.main",
+   "Ensure hostnames are logged for GCP PostgreSQL databases"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_54",
+   "google_sql_database_instance.main",
+   "Ensure PostgreSQL database 'log_lock_waits' flag is set to 'on'"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_109",
+   "google_sql_database_instance.main",
+   "Ensure the GCP PostgreSQL database log levels are set to ERROR or lower"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_111",
+   "google_sql_database_instance.main",
+   "Ensure GCP PostgreSQL logs SQL statements"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_145",
+   "google_sql_database_instance.main",
+   "Ensure GCP PostgreSQL 'log_statement' flag is set to 'ddl' or 'mod'"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_14",
+   "google_sql_database_instance.main",
+   "Ensure all Cloud SQL database instance have backup configuration enabled"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_11",
+   "google_sql_database_instance.main",
+   "Ensure that Cloud SQL database Instances are not open to the world"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_6",
+   "google_sql_database_instance.main",
+   "Ensure all Cloud SQL database instance requires all incoming connections to use SSL"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_60",
+   "google_sql_database_instance.main",
+   "Ensure Cloud SQL database does not have public IP"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_62",
+   "google_storage_bucket.backups",
+   "Bucket should log access"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV_GCP_78",
+   "google_storage_bucket.backups",
+   "Ensure Cloud storage has versioning enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.ledger",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.ledger",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.ledger",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.ledger",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.ledger",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_18",
+   "checkov",
+   "CKV_GCP_62",
+   "google_storage_bucket.backups",
+   "Bucket should log access"
+  ],
+  [
+   "seeded_18",
+   "checkov",
+   "CKV_GCP_78",
+   "google_storage_bucket.backups",
+   "Ensure Cloud storage has versioning enabled"
+  ],
+  [
+   "seeded_18",
+   "checkov",
+   "CKV_GCP_2",
+   "google_compute_firewall.workers",
+   "Ensure Google compute firewall ingress does not allow unrestricted ssh access"
+  ],
+  [
+   "seeded_19",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.logs",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_19",
+   "checkov",
+   "CKV_AWS_142",
+   "aws_redshift_cluster.warehouse",
+   "Ensure that Redshift cluster is encrypted by KMS"
+  ],
+  [
+   "seeded_19",
+   "checkov",
+   "CKV_AWS_71",
+   "aws_redshift_cluster.warehouse",
+   "Ensure Redshift Cluster logging is enabled"
+  ],
+  [
+   "seeded_19",
+   "checkov",
+   "CKV_AWS_321",
+   "aws_redshift_cluster.warehouse",
+   "Ensure Redshift clusters use enhanced VPC routing"
+  ],
+  [
+   "seeded_19",
+   "checkov",
+   "CKV_AWS_154",
+   "aws_redshift_cluster.warehouse",
+   "Ensure Redshift is not deployed outside of a VPC"
+  ],
+  [
+   "seeded_20",
+   "checkov",
+   "CKV_GCP_62",
+   "google_storage_bucket.exports",
+   "Bucket should log access"
+  ],
+  [
+   "seeded_20",
+   "checkov",
+   "CKV_GCP_78",
+   "google_storage_bucket.exports",
+   "Ensure Cloud storage has versioning enabled"
+  ],
+  [
+   "seeded_20",
+   "checkov",
+   "CKV_GCP_114",
+   "google_storage_bucket.exports",
+   "Ensure public access prevention is enforced on Cloud Storage bucket"
+  ],
+  [
+   "seeded_20",
+   "checkov",
+   "CKV_GCP_28",
+   "google_storage_bucket_iam_member.viewer",
+   "Ensure that Cloud Storage bucket is not anonymously or publicly accessible"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_96",
+   "aws_rds_cluster.billing",
+   "Ensure all data stored in Aurora is securely encrypted at rest"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_313",
+   "aws_rds_cluster.billing",
+   "Ensure RDS cluster configured to copy tags to snapshots"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_327",
+   "aws_rds_cluster.billing",
+   "Ensure RDS Clusters are encrypted using KMS CMKs"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_162",
+   "aws_rds_cluster.billing",
+   "Ensure RDS cluster has IAM authentication enabled"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_324",
+   "aws_rds_cluster.billing",
+   "Ensure that RDS Cluster log capture is enabled"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV_AWS_139",
+   "aws_rds_cluster.billing",
+   "Ensure that RDS clusters have deletion protection enabled"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV_AZURE_113",
+   "azurerm_mssql_server.crm",
+   "Ensure that SQL server disables public network access"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV_AZURE_11",
+   "azurerm_mssql_firewall_rule.clients",
+   "Ensure no SQL Databases allow ingress from 0.0.0.0/0 (ANY IP)"
+  ],
+  [
+   "seeded_24",
+   "checkov",
+   "CKV_AWS_126",
+   "aws_instance.cache",
+   "Ensure that detailed monitoring is enabled for EC2 instances"
+  ],
+  [
+   "seeded_24",
+   "checkov",
+   "CKV_AWS_135",
+   "aws_instance.cache",
+   "Ensure that EC2 is EBS optimized"
+  ],
+  [
+   "seeded_24",
+   "checkov",
+   "CKV_AWS_8",
+   "aws_instance.cache",
+   "Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_129",
+   "aws_db_instance.ledger",
+   "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_226",
+   "aws_db_instance.ledger",
+   "Ensure DB instance gets all minor upgrades automatically"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_118",
+   "aws_db_instance.ledger",
+   "Ensure that enhanced monitoring is enabled for Amazon RDS instances"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_161",
+   "aws_db_instance.ledger",
+   "Ensure RDS database has IAM authentication enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_293",
+   "aws_db_instance.ledger",
+   "Ensure that AWS database instances have deletion protection enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_353",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have performance insights enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_157",
+   "aws_db_instance.ledger",
+   "Ensure that RDS instances have Multi-AZ enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_1",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies that allow full \"*-*\" administrative privileges are not created"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_107",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies does not allow credentials exposure"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_108",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies does not allow data exfiltration"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_109",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies does not allow permissions management / resource exposure without constraints"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_110",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies does not allow privilege escalation"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_111",
+   "aws_iam_policy_document.ops",
+   "Ensure IAM policies does not allow write access without constraints"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_356",
+   "aws_iam_policy_document.ops",
+   "Ensure no IAM policies documents allow \"*\" as a statement's resource for restrictable actions"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV_AWS_49",
+   "aws_iam_policy_document.ops",
+   "Ensure no IAM policies documents allow \"*\" as a statement's actions"
+  ],
+  [
+   "seeded_26",
+   "checkov",
+   "CKV_AWS_273",
+   "aws_iam_user.helpdesk",
+   "Ensure access is controlled through SSO and not AWS IAM defined users"
+  ],
+  [
+   "seeded_26",
+   "checkov",
+   "CKV_AWS_40",
+   "aws_iam_user_policy.helpdesk",
+   "Ensure IAM policies are attached only to groups or roles (Reducing access management complexity may in-turn reduce opportunity for a principal to inadvertently receive or retain excessive privileges.)"
+  ],
+  [
+   "seeded_26",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.logs",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.logs",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV_AZURE_59",
+   "azurerm_storage_account.media",
+   "Ensure that Storage accounts disallow public access"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV_AZURE_33",
+   "azurerm_storage_account.media",
+   "Ensure Storage logging is enabled for Queue service for read, write and delete requests"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV_AZURE_44",
+   "azurerm_storage_account.media",
+   "Ensure Storage Account is using the latest version of TLS encryption"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV_AZURE_206",
+   "azurerm_storage_account.media",
+   "Ensure that Storage Accounts use replication"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV_AZURE_34",
+   "azurerm_storage_container.media",
+   "Ensure that 'Public access level' is set to Private for blob containers"
+  ],
+  [
+   "seeded_30",
+   "checkov",
+   "CKV_AWS_189",
+   "aws_ebs_volume.data",
+   "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV2_AWS_30",
+   "aws_db_instance.ledger",
+   "Ensure Postgres RDS as aws_db_instance has Query Logging enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV2_AWS_30",
+   "aws_db_instance.portal",
+   "Ensure Postgres RDS as aws_db_instance has Query Logging enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV2_AWS_30",
+   "aws_db_instance.crm",
+   "Ensure Postgres RDS as aws_db_instance has Query Logging enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV2_AWS_30",
+   "aws_db_instance.ledger",
+   "Ensure Postgres RDS as aws_db_instance has Query Logging enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV2_AWS_30",
+   "aws_db_instance.ledger",
+   "Ensure Postgres RDS as aws_db_instance has Query Logging enabled"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV2_AWS_27",
+   "aws_rds_cluster.billing",
+   "Ensure Postgres RDS as aws_rds_cluster has Query Logging enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV2_AWS_8",
+   "aws_rds_cluster.events",
+   "Ensure that RDS clusters has backup plan of AWS Backup"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV2_AWS_8",
+   "aws_rds_cluster.billing",
+   "Ensure that RDS clusters has backup plan of AWS Backup"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.ledger",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.orders",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.portal",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_15",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.crm",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.ledger",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV2_AWS_60",
+   "aws_db_instance.ledger",
+   "Ensure RDS instance with copy tags to snapshots is enabled"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.archive",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.reports",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.uploads",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV2_AWS_62",
+   "aws_s3_bucket.assets",
+   "Ensure S3 buckets should have event notifications enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV2_AWS_41",
+   "aws_instance.build",
+   "Ensure an IAM role is attached to EC2 instance"
+  ],
+  [
+   "seeded_24",
+   "checkov",
+   "CKV2_AWS_41",
+   "aws_instance.cache",
+   "Ensure an IAM role is attached to EC2 instance"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.archive",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.reports",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.uploads",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV_AWS_18",
+   "aws_s3_bucket.assets",
+   "Ensure the S3 bucket has access logging enabled"
+  ],
+  [
+   "seeded_25",
+   "checkov",
+   "CKV2_AWS_40",
+   "aws_iam_policy_document.ops",
+   "Ensure AWS IAM policy does not allow full IAM privileges"
+  ],
+  [
+   "seeded_26",
+   "checkov",
+   "CKV2_AWS_40",
+   "aws_iam_user_policy.helpdesk",
+   "Ensure AWS IAM policy does not allow full IAM privileges"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.archive",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.reports",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.uploads",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV_AWS_21",
+   "aws_s3_bucket.assets",
+   "Ensure all data stored in the S3 bucket have versioning enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV2_AWS_6",
+   "aws_s3_bucket.reports",
+   "Ensure that S3 bucket has a Public Access block"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV2_AWS_6",
+   "aws_s3_bucket.uploads",
+   "Ensure that S3 bucket has a Public Access block"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV2_AWS_6",
+   "aws_s3_bucket.assets",
+   "Ensure that S3 bucket has a Public Access block"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.archive",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.reports",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.uploads",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV2_AWS_61",
+   "aws_s3_bucket.assets",
+   "Ensure that an S3 bucket has a lifecycle configuration"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.reports",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.uploads",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV_AWS_144",
+   "aws_s3_bucket.assets",
+   "Ensure that S3 bucket has cross-region replication enabled"
+  ],
+  [
+   "seeded_03",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.app",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_06",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.bastion",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_08",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.nodes",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.transfer",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_12",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.bastion",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_14",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.bastion",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_21",
+   "checkov",
+   "CKV2_AWS_5",
+   "aws_security_group.bastion",
+   "Ensure that Security Groups are attached to another resource"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV2_AZURE_27",
+   "azurerm_mssql_server.crm",
+   "Ensure Azure AD authentication is enabled for Azure SQL (MSSQL)"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV2_AZURE_45",
+   "azurerm_mssql_server.crm",
+   "Ensure Microsoft SQL server is configured with private endpoint"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_40",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is not configured with Shared Key authorization"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_40",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is not configured with Shared Key authorization"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_40",
+   "azurerm_storage_account.media",
+   "Ensure storage account is not configured with Shared Key authorization"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_33",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is configured with private endpoint"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_33",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is configured with private endpoint"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_33",
+   "azurerm_storage_account.media",
+   "Ensure storage account is configured with private endpoint"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_41",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is configured with SAS expiration policy"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_41",
+   "azurerm_storage_account.audit",
+   "Ensure storage account is configured with SAS expiration policy"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_41",
+   "azurerm_storage_account.media",
+   "Ensure storage account is configured with SAS expiration policy"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_38",
+   "azurerm_storage_account.audit",
+   "Ensure soft-delete is enabled on Azure storage account"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_38",
+   "azurerm_storage_account.audit",
+   "Ensure soft-delete is enabled on Azure storage account"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_38",
+   "azurerm_storage_account.media",
+   "Ensure soft-delete is enabled on Azure storage account"
+  ],
+  [
+   "seeded_01",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_04",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_05",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_07",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_09",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_10",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.archive",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_17",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.reports",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.uploads",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_28",
+   "checkov",
+   "CKV_AWS_145",
+   "aws_s3_bucket.assets",
+   "Ensure that S3 buckets are encrypted with KMS by default"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_20",
+   "aws_s3_bucket.uploads",
+   "S3 Bucket has an ACL defined which allows public READ access."
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV_AZURE_24",
+   "azurerm_mssql_server.crm",
+   "Ensure that 'Auditing' Retention is 'greater than 90 days' for SQL servers"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV2_AZURE_2",
+   "azurerm_mssql_server.crm",
+   "Ensure that Vulnerability Assessment (VA) is enabled on a SQL server by setting a Storage Account"
+  ],
+  [
+   "seeded_22",
+   "checkov",
+   "CKV_AZURE_23",
+   "azurerm_mssql_server.crm",
+   "Ensure that 'Auditing' is set to 'On' for SQL servers"
+  ],
+  [
+   "seeded_23",
+   "checkov",
+   "CKV_AWS_57",
+   "aws_s3_bucket.uploads",
+   "S3 Bucket has an ACL defined which allows public WRITE access."
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_21",
+   "azurerm_storage_container.audit",
+   "Ensure Storage logging is enabled for Blob service for read requests"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_21",
+   "azurerm_storage_container.audit",
+   "Ensure Storage logging is enabled for Blob service for read requests"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_21",
+   "azurerm_storage_container.media",
+   "Ensure Storage logging is enabled for Blob service for read requests"
+  ],
+  [
+   "seeded_16",
+   "checkov",
+   "CKV2_GCP_13",
+   "google_sql_database_instance.main",
+   "Ensure PostgreSQL database flag 'log_duration' is set to 'on'"
+  ],
+  [
+   "seeded_02",
+   "checkov",
+   "CKV2_AZURE_1",
+   "azurerm_storage_account.audit",
+   "Ensure storage for critical data are encrypted with Customer Managed Key"
+  ],
+  [
+   "seeded_11",
+   "checkov",
+   "CKV2_AZURE_1",
+   "azurerm_storage_account.audit",
+   "Ensure storage for critical data are encrypted with Customer Managed Key"
+  ],
+  [
+   "seeded_29",
+   "checkov",
+   "CKV2_AZURE_1",
+   "azurerm_storage_account.media",
+   "Ensure storage for critical data are encrypted with Customer Managed Key"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "38c5ee0d-7f22-4260-ab72-5073048df100",
+   "aws_s3_bucket_acl.uploads",
+   "S3 Bucket ACL Allows Read Or Write to All Users"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "7af43613-6bb9-4a0e-8c4d-1314b799425e",
+   "aws_s3_bucket_policy.${aws_s3_bucket.reports.id}",
+   "S3 Bucket Access to Any Principal"
+  ],
+  [
+   "seeded_16",
+   "kics",
+   "b187edca-b81e-4fdc-aff4-aab57db45edb",
+   "google_sql_database_instance.main",
+   "SQL DB Instance Publicly Accessible"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "25c0ea09-f1c5-4380-b055-3b83863f2bb8",
+   "azurerm_mssql_firewall_rule.clients",
+   "SQLServer Ingress From Any IP"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "d7ba74da-2da0-4d4b-83c8-2fd72a3f6c28",
+   "azurerm_mssql_firewall_rule.clients",
+   "Unrestricted SQL Server Access"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "1a690d1d-0ae7-49fa-b2db-b75ae0dd1d3e",
+   "aws_rds_cluster.billing",
+   "Aurora With Disabled at Rest Encryption"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "1f624961-9a18-4387-91c8-3856e1974b6f",
+   "aws_instance.cache",
+   "Block Device Is Not Encrypted"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "4766d3ea-241c-4ee6-93ff-c380c996bd1a",
+   "aws_docdb_cluster.catalog",
+   "DOCDB Cluster Without KMS"
+  ],
+  [
+   "seeded_11",
+   "kics",
+   "a5613650-32ec-4975-a305-31af783153ea",
+   "azurerm_storage_account.acmeauditstore",
+   "Default Azure Storage Account Network Access Is Too Permissive"
+  ],
+  [
+   "seeded_29",
+   "kics",
+   "a5613650-32ec-4975-a305-31af783153ea",
+   "azurerm_storage_account.acmemediastore",
+   "Default Azure Storage Account Network Access Is Too Permissive"
+  ],
+  [
+   "seeded_02",
+   "kics",
+   "a5613650-32ec-4975-a305-31af783153ea",
+   "azurerm_storage_account.acmeauditstore",
+   "Default Azure Storage Account Network Access Is Too Permissive"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "575a2155-6af1-4026-b1af-d5bc8fe2a904",
+   "aws_iam_policy_document.ops",
+   "IAM Policy Grants Full Permissions"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "ade36cf4-329f-4830-a83d-9db72c800507",
+   "azurerm_mssql_server.acme-crm-sql",
+   "MSSQL Server Public Network Access Enabled"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "3199c26c-7871-4cb3-99c2-10a59244ce7f",
+   "aws_rds_cluster.billing",
+   "RDS Storage Not Encrypted"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "1df37f4b-7197-45ce-83f8-9994d2fcf885",
+   "aws_s3_bucket_policy.${aws_s3_bucket.reports.id}",
+   "S3 Bucket Allows Get Action From All Principals"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "381c3f2a-ef6f-4eff-99f7-b169cda3422c",
+   "aws_security_group_rule.transfer",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "381c3f2a-ef6f-4eff-99f7-b169cda3422c",
+   "aws_security_group_rule.transfer",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "381c3f2a-ef6f-4eff-99f7-b169cda3422c",
+   "aws_security_group_rule.transfer",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "381c3f2a-ef6f-4eff-99f7-b169cda3422c",
+   "aws_security_group_rule.transfer",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "381c3f2a-ef6f-4eff-99f7-b169cda3422c",
+   "aws_security_group_rule.transfer",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_02",
+   "kics",
+   "594c198b-4d79-41b8-9b36-fde13348b619",
+   "azurerm_network_security_rule.jump-host",
+   "Sensitive Port Is Exposed To Entire Network"
+  ],
+  [
+   "seeded_29",
+   "kics",
+   "dd5230f8-a577-4bbb-b7ac-f2c2fe7d5299",
+   "azurerm_storage_container.media",
+   "Storage Container Is Publicly Accessible"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "590d878b-abdc-428f-895a-e2b68a0e1998",
+   "aws_security_group_rule.transfer",
+   "Unknown Port Exposed To Internet"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "4728cd65-a20c-49da-8b31-9c08b423e4db",
+   "aws_security_group_rule.transfer",
+   "Unrestricted Security Group Ingress"
+  ],
+  [
+   "seeded_20",
+   "kics",
+   "c010082c-76e0-4b91-91d9-6e8439e455dd",
+   "google_storage_bucket_iam_member.viewer",
+   "Cloud Storage Bucket Is Publicly Accessible"
+  ],
+  [
+   "seeded_16",
+   "kics",
+   "d6cabc3a-d57e-48c2-b341-bf3dd4f4a120",
+   "google_storage_bucket.acme-backups",
+   "Cloud Storage Bucket Logging Not Enabled"
+  ],
+  [
+   "seeded_18",
+   "kics",
+   "d6cabc3a-d57e-48c2-b341-bf3dd4f4a120",
+   "google_storage_bucket.acme-backups",
+   "Cloud Storage Bucket Logging Not Enabled"
+  ],
+  [
+   "seeded_20",
+   "kics",
+   "d6cabc3a-d57e-48c2-b341-bf3dd4f4a120",
+   "google_storage_bucket.acme-exports",
+   "Cloud Storage Bucket Logging Not Enabled"
+  ],
+  [
+   "seeded_18",
+   "kics",
+   "e7e961ac-d17e-4413-84bc-8a1fbe242944",
+   "google_storage_bucket.acme-backups",
+   "Cloud Storage Bucket Versioning Disabled"
+  ],
+  [
+   "seeded_20",
+   "kics",
+   "e7e961ac-d17e-4413-84bc-8a1fbe242944",
+   "google_storage_bucket.acme-exports",
+   "Cloud Storage Bucket Versioning Disabled"
+  ],
+  [
+   "seeded_16",
+   "kics",
+   "e7e961ac-d17e-4413-84bc-8a1fbe242944",
+   "google_storage_bucket.acme-backups",
+   "Cloud Storage Bucket Versioning Disabled"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "56f6a008-1b14-4af4-b9b2-ab7cf7e27641",
+   "aws_docdb_cluster.catalog",
+   "DocDB Logging Is Disabled"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "5a2486aa-facf-477d-a5c1-b010789459ce",
+   "aws_instance.cache",
+   "EC2 Instance Has Public IP"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "5a2486aa-facf-477d-a5c1-b010789459ce",
+   "aws_instance.build",
+   "EC2 Instance Has Public IP"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "23b70e32-032e-4fa6-ba5c-82f56b9980e6",
+   "aws_instance.build",
+   "EC2 Instance Monitoring Disabled"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "23b70e32-032e-4fa6-ba5c-82f56b9980e6",
+   "aws_instance.cache",
+   "EC2 Instance Monitoring Disabled"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "228497f6-414f-41c8-9113-f36a2b1b7975",
+   "aws_rds_cluster.billing",
+   "IAM DB Cluster Auth Not Enabled"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "228497f6-414f-41c8-9113-f36a2b1b7975",
+   "aws_rds_cluster.events",
+   "IAM DB Cluster Auth Not Enabled"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.orders",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.ledger",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.crm",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.ledger",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.portal",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+   "aws_db_instance.ledger",
+   "IAM Database Auth Not Enabled"
+  ],
+  [
+   "seeded_26",
+   "kics",
+   "b4378389-a9aa-44ee-91e7-ef183f11079e",
+   "aws_iam_user_policy.helpdesk",
+   "IAM Policies Attached To User"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "2f37c4a3-58b9-4afe-8a87-d7f1d2286f84",
+   "aws_iam_policy_document.ops",
+   "IAM Policies With Full Privileges"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "ba2ed23b-52d3-45ca-be25-f6c358d45abd",
+   "aws_iam_policy_document.ops",
+   "IAM policy allows for data exfiltration"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "609839ae-bd81-4375-9910-5bce72ae7b92",
+   "azurerm_mssql_server.acme-crm-sql",
+   "MSSQL Server Auditing Disabled"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "25cd1853-7e80-4106-9ac3-03f8636c25be",
+   "azurerm_mssql_server.acme-crm-sql",
+   "MSSQL Server Database With Alerts Disabled"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "e542bd46-58c4-4e0f-a52a-1fb4f9548e02",
+   "aws_rds_cluster.billing",
+   "RDS Cluster With Backup Disabled"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "e542bd46-58c4-4e0f-a52a-1fb4f9548e02",
+   "aws_rds_cluster.events",
+   "RDS Cluster With Backup Disabled"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.portal",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.orders",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.ledger",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.ledger",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.crm",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+   "aws_db_instance.ledger",
+   "RDS With Backup Disabled"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.orders",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.crm",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.portal",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.ledger",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.ledger",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+   "aws_db_instance.ledger",
+   "RDS Without Logging"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "15ffbacc-fa42-4f6f-a57d-2feac7365caa",
+   "aws_redshift_cluster.warehouse",
+   "Redshift Cluster Logging Disabled"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "15ffbacc-fa42-4f6f-a57d-2feac7365caa",
+   "aws_redshift_cluster.bi",
+   "Redshift Cluster Logging Disabled"
+  ],
+  [
+   "seeded_11",
+   "kics",
+   "3fa5900f-9aac-4982-96b2-a6143d9c99fb",
+   "azurerm_role_definition.platform-operator",
+   "Role Definition Allows Custom Role Creation"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-user-uploads",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-monthly-reports",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_28",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-web-assets",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_07",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "f861041c-8c9f-4156-acfc-5e6e524f5884",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Logging Disabled"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "4bc4dd4c-7d8d-405e-a0fb-57fa4c31b4d9",
+   "aws_s3_bucket_policy.${aws_s3_bucket.reports.id}",
+   "S3 Bucket Policy Accepts HTTP Requests"
+  ],
+  [
+   "seeded_07",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-monthly-reports",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-user-uploads",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_28",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-web-assets",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "568a4d22-3517-44a6-a7ad-6a7eed88722c",
+   "aws_s3_bucket.acme-archive-data",
+   "S3 Bucket Without Versioning"
+  ],
+  [
+   "seeded_16",
+   "kics",
+   "cf3c7631-cd1e-42f3-8801-a561214a6e79",
+   "google_sql_database_instance.main",
+   "SQL DB Instance Backup Disabled"
+  ],
+  [
+   "seeded_18",
+   "kics",
+   "c4dcdcdf-10dd-4bf4-b4a0-8f6239e6aaa0",
+   "google_compute_firewall.allow-workers",
+   "SSH Access Is Not Restricted"
+  ],
+  [
+   "seeded_02",
+   "kics",
+   "3e3c175e-aadf-4e2b-a464-3fdac5748d24",
+   "azurerm_network_security_rule.jump-host",
+   "SSH Is Exposed To The Internet"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "65905cec-d691-4320-b320-2000436cb696",
+   "aws_security_group_rule.transfer",
+   "Security Group With Unrestricted Access To SSH"
+  ],
+  [
+   "seeded_29",
+   "kics",
+   "12944ec4-1fa0-47be-8b17-42a034f937c2",
+   "azurerm_storage_account.acmemediastore",
+   "Storage Account Not Forcing HTTPS"
+  ],
+  [
+   "seeded_11",
+   "kics",
+   "12944ec4-1fa0-47be-8b17-42a034f937c2",
+   "azurerm_storage_account.acmeauditstore",
+   "Storage Account Not Forcing HTTPS"
+  ],
+  [
+   "seeded_02",
+   "kics",
+   "12944ec4-1fa0-47be-8b17-42a034f937c2",
+   "azurerm_storage_account.acmeauditstore",
+   "Storage Account Not Forcing HTTPS"
+  ],
+  [
+   "seeded_29",
+   "kics",
+   "5400f379-a347-4bdd-a032-446465fdcc6f",
+   "azurerm_storage_account.acmemediastore",
+   "Trusted Microsoft Services Not Enabled"
+  ],
+  [
+   "seeded_11",
+   "kics",
+   "5400f379-a347-4bdd-a032-446465fdcc6f",
+   "azurerm_storage_account.acmeauditstore",
+   "Trusted Microsoft Services Not Enabled"
+  ],
+  [
+   "seeded_02",
+   "kics",
+   "5400f379-a347-4bdd-a032-446465fdcc6f",
+   "azurerm_storage_account.acmeauditstore",
+   "Trusted Microsoft Services Not Enabled"
+  ],
+  [
+   "seeded_26",
+   "kics",
+   "3ddfa124-6407-4845-a501-179f90c65097",
+   "aws_iam_user_policy.helpdesk",
+   "Authentication Without MFA"
+  ],
+  [
+   "seeded_14",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_07",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_28",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_06",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_26",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_30",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+   "n/a.n/a",
+   "IAM Access Analyzer Not Enabled"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "a31a5a29-718a-4ff4-8001-a69e5e4d029e",
+   "aws_instance.cache",
+   "Instance With No VPC"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "a31a5a29-718a-4ff4-8001-a69e5e4d029e",
+   "aws_instance.build",
+   "Instance With No VPC"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "0ca1017d-3b80-423e-bb9c-6cd5898d34bd",
+   "aws_iam_policy.ops-team",
+   "Lambda IAM InvokeFunction Misconfigured"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "0a494a6a-ebe2-48a0-9d77-cf9d5125e1b3",
+   "aws_redshift_cluster.bi",
+   "Redshift Cluster Without VPC"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "0a494a6a-ebe2-48a0-9d77-cf9d5125e1b3",
+   "aws_redshift_cluster.warehouse",
+   "Redshift Cluster Without VPC"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "0a494a6a-ebe2-48a0-9d77-cf9d5125e1b3",
+   "aws_redshift_cluster.bi",
+   "Redshift Cluster Without VPC"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "0a494a6a-ebe2-48a0-9d77-cf9d5125e1b3",
+   "aws_redshift_cluster.warehouse",
+   "Redshift Cluster Without VPC"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "41abc6cc-dde1-4217-83d3-fb5f0cc09d8f",
+   "aws_redshift_cluster.warehouse",
+   "Redshift Using Default Port"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "41abc6cc-dde1-4217-83d3-fb5f0cc09d8f",
+   "aws_redshift_cluster.bi",
+   "Redshift Using Default Port"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "92fe237e-074c-4262-81a4-2077acb928c1",
+   "aws_security_group.bastion",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "92fe237e-074c-4262-81a4-2077acb928c1",
+   "aws_security_group.bastion",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_06",
+   "kics",
+   "92fe237e-074c-4262-81a4-2077acb928c1",
+   "aws_security_group.bastion",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "92fe237e-074c-4262-81a4-2077acb928c1",
+   "aws_security_group.app",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_14",
+   "kics",
+   "92fe237e-074c-4262-81a4-2077acb928c1",
+   "aws_security_group.bastion",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "c6c7b33d-d7f6-4ab8-8c82-ca0431ecdb7e",
+   "azurerm_network_security_rule.admin-ssh",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_29",
+   "kics",
+   "c6c7b33d-d7f6-4ab8-8c82-ca0431ecdb7e",
+   "azurerm_network_security_rule.admin-ssh",
+   "Sensitive Port Is Exposed To Wide Private Network"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.orders",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_rds_cluster.events",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.crm",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.ledger",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_rds_cluster.billing",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.portal",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.ledger",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+   "aws_db_instance.ledger",
+   "Tags Not Copied to RDS Cluster Snapshot"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.orders-reader",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.logs",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_rds_cluster_instance.events",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_redshift_cluster.warehouse",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.orders-reader",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.ledger",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_07",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.crm",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_26",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.logs",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_07",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.ci-deploy",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_06",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_role.batch-worker",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_rds_cluster.events",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.bastion",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_30",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.orders-reader",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_28",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.assets",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.bastion",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.ledger",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_instance.build",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_04",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.ledger",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_10",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.orders",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.uploads",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.app",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_09",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.transfer",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_05",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.archive",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_06",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.bastion",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_30",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.data",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_14",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_security_group.bastion",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_01",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_docdb_cluster.catalog",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_25",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.ops-team",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_instance.cache",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_db_instance.portal",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_17",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_s3_bucket.reports",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_rds_cluster.billing",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_26",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_user.helpdesk",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_13",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_redshift_cluster.bi",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_28",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.logs",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_19",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.logs",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_14",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_ebs_volume.scratch",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_15",
+   "kics",
+   "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+   "aws_iam_policy.orders-reader",
+   "Resource Not Using Tags"
+  ],
+  [
+   "seeded_03",
+   "kics",
+   "4849211b-ac39-479e-ae78-5694d506cb24",
+   "aws_security_group.app",
+   "Security Group Not Used"
+  ],
+  [
+   "seeded_21",
+   "kics",
+   "4849211b-ac39-479e-ae78-5694d506cb24",
+   "aws_security_group.bastion",
+   "Security Group Not Used"
+  ],
+  [
+   "seeded_12",
+   "kics",
+   "4849211b-ac39-479e-ae78-5694d506cb24",
+   "aws_security_group.bastion",
+   "Security Group Not Used"
+  ],
+  [
+   "seeded_14",
+   "kics",
+   "4849211b-ac39-479e-ae78-5694d506cb24",
+   "aws_security_group.bastion",
+   "Security Group Not Used"
+  ],
+  [
+   "seeded_06",
+   "kics",
+   "4849211b-ac39-479e-ae78-5694d506cb24",
+   "aws_security_group.bastion",
+   "Security Group Not Used"
+  ],
+  [
+   "seeded_22",
+   "kics",
+   "2a153952-2544-4687-bcc9-cc8fea814a9b",
+   "n/a.n/a",
+   "Variable Without Description"
+  ],
+  [
+   "seeded_23",
+   "kics",
+   "2a153952-2544-4687-bcc9-cc8fea814a9b",
+   "n/a.n/a",
+   "Variable Without Description"
+  ],
+  [
+   "seeded_24",
+   "kics",
+   "2a153952-2544-4687-bcc9-cc8fea814a9b",
+   "n/a.n/a",
+   "Variable Without Description"
+  ]
+ ],
+ "parse_errors": [],
+ "queries_failed": 0,
+ "files_parsed": 28,
+ "files_scanned": 29
+}

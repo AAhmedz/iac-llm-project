@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "question": "How many alerts are there?",
+  "sql": "SELECT count(*) FROM duckdb.alerts",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 2,
+  "question": "How many distinct modules appear?",
+  "sql": "SELECT count(DISTINCT module_id) FROM duckdb_alerts",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 3,
+  "question": "Count alerts by scanner.",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE scanner = 'checkov'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 4,
+  "question": "How many real alerts did KICS report?",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE tool = 'kics'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 5,
+  "question": "How many seeded alerts did Checkov report?",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE dataset = 'seeded' AND tool = 'checkov'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 6,
+  "question": "Which real modules had a public storage bucket alert?",
+  "sql": "SELECT module_id FROM findings WHERE severity = 'public_bucket'",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 7,
+  "question": "Count high severity alerts per scanner.",
+  "sql": "SELECT severity FROM findings WHERE severity > 'high'",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 8,
+  "question": "How many different KICS checks triggered?",
+  "sql": "SELECT count(DISTINCT check_id) FROM duckdb_alerts WHERE tool = 'kics'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 9,
+  "question": "Which seeded modules had an open SSH alert?",
+  "sql": "SELECT module_id FROM findings WHERE severity = 'open_ssh'",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 10,
+  "question": "Count real alerts by known defect type, excluding null types.",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE tool = 'checkov' AND severity = 'public_bucket' AND defect_type IN ('public_bucket', 'open_ssh', 'public_database', 'unencrypted_database', 'wildcard_iam', 'unencrypted_disk')",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 11,
+  "question": "How many alerts have no recorded severity?",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE severity IS NULL",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 12,
+  "question": "Which modules have alerts from both tools?",
+  "sql": "SELECT module_id FROM findings WHERE tool IN ('checkov', 'kics')",
+  "correct": false,
+  "rows": 3753,
+  "error": ""
+ },
+ {
+  "id": 13,
+  "question": "Count alerts by dataset and tool.",
+  "sql": "SELECT dataset, tool, COUNT(*) FROM alerts GROUP BY dataset, tool",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 14,
+  "question": "How many seeded alerts involve wildcard IAM permissions?",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE dataset = 'seeded' AND tool = 'checkov' AND check_id = 'wildcard_iam'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ },
+ {
+  "id": 15,
+  "question": "Count real modules with an unencrypted disk alert.",
+  "sql": "SELECT COUNT(*) FROM duckdb.alerts WHERE module_id = 'real' AND severity = 'unencrypted_disk'",
+  "correct": false,
+  "rows": 0,
+  "error": "Use a single SELECT on findings"
+ }
+]

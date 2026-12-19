@@ -1,0 +1,23 @@
+{
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/20261219005551/eu-north-1/index.csv",
+  "FormatVersion": "v1.0",
+  "Disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+  "Publication Date": "2026-12-19T00:55:51Z",
+  "Version": "20261219005551",
+  "OfferCode": "AmazonEC2",
+  "SKU": "RZ2CPJT3JCVWXCQM",
+  "RateCode": "RZ2CPJT3JCVWXCQM.JRTCKXETXF.6YS6EN2CT7",
+  "PriceDescription": "$0.0216 per On Demand Linux t3.small Instance Hour",
+  "EffectiveDate": "2026-12-01",
+  "Unit": "Hrs",
+  "PricePerUnit": "0.0216000000",
+  "Currency": "USD",
+  "Location": "EU (Stockholm)",
+  "Instance Type": "t3.small",
+  "Tenancy": "Shared",
+  "Operating System": "Linux",
+  "usageType": "EUN1-BoxUsage:t3.small",
+  "operation": "RunInstances",
+  "CapacityStatus": "Used",
+  "scope": "Active compute time prorated on an already running host. Excludes idle time, startup minimum, IPv4, disks, surplus credits, other services, taxes and discounts. This estimate cannot establish billed charges."
+}

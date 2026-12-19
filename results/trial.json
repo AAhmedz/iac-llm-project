@@ -1,0 +1,19 @@
+{
+  "attempts": 290,
+  "before_ready": 16,
+  "failures": {
+    "ConnectionError": 12,
+    "503": 3,
+    "502": 1
+  },
+  "first_valid": "2026-12-19T11:11:55.943853+00:00",
+  "validated": 274,
+  "by_worker": {
+    "ip-10-0-145-245.eu-north-1.compute.internal": 266,
+    "ip-10-0-128-203.eu-north-1.compute.internal": 8
+  },
+  "median_ms": 172.0,
+  "p95_nearest_rank_ms": 188.0,
+  "first_second_worker": "2026-12-19T11:16:59.470792+00:00",
+  "deleted": "2026-12-19T11:20:30.417000+00:00"
+}

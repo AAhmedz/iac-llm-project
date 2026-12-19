@@ -1,0 +1,111 @@
+{
+  "activities": [
+    [
+      "2026-12-19T11:16:40.049000+00:00",
+      null,
+      "WaitingForInstanceWarmup",
+      "Launching a new EC2 instance: i-redacted0000",
+      "At 2026-12-19T11:16:32Z a monitor alarm iac-summary-20261219110907-Requests-Wu1qwEdGfRZy in state ALARM triggered policy iac-summary-20261219110907-ScaleOut-i0t44WvEpLNg changing the desired capacity from 1 to 2.  At 2026-12-19T11:16:38Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1 to 2."
+    ],
+    [
+      "2026-12-19T11:11:40.466000+00:00",
+      "2026-12-19T11:12:15+00:00",
+      "Successful",
+      "Launching a new EC2 instance: i-redacted0001",
+      "At 2026-12-19T11:11:32Z a user request update of AutoScalingGroup constraints to min: 1, max: 2, desired: 1 changing the desired capacity from 0 to 1.  At 2026-12-19T11:11:38Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 1."
+    ]
+  ],
+  "targets": {
+    "TargetHealthDescriptions": [
+      {
+        "Target": {
+          "Id": "i-redacted0001",
+          "Port": 8501
+        },
+        "HealthCheckPort": "8501",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      },
+      {
+        "Target": {
+          "Id": "i-redacted0000",
+          "Port": 8501
+        },
+        "HealthCheckPort": "8501",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      }
+    ]
+  },
+  "alarm": [
+    [
+      "2026-12-19T11:16:32.028000+00:00",
+      "iac-summary-20261219110907-Requests-Wu1qwEdGfRZy",
+      "Alarm updated from OK to ALARM",
+      "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-19T11:12:46.910+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":10.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-19T11:09:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 2 out of the last 3 datapoints [51.0 (19/12/26 11:13:00), 52.0 (19/12/26 11:12:00)] were greater than or equal to the threshold (10.0) (minimum 1 datapoint for OK -> ALARM transition).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-19T11:16:32.025+0000\",\"startDate\":\"2026-12-19T11:11:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[5.0,52.0,51.0],\"threshold\":10.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-19T11:13:00.000+0000\",\"sampleCount\":52.0,\"value\":51.0}]}}}"
+    ],
+    [
+      "2026-12-19T11:12:46.912000+00:00",
+      "iac-summary-20261219110907-Requests-Wu1qwEdGfRZy",
+      "Alarm updated from INSUFFICIENT_DATA to OK",
+      "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"INSUFFICIENT_DATA\",\"stateReason\":\"Unchecked: Initial alarm creation\"},\"newState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-19T11:12:46.910+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":10.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-19T11:09:00.000+0000\"}]}}}"
+    ]
+  ],
+  "stack": {
+    "name": "iac-summary-20261219110907",
+    "created": "2026-12-19T11:09:08.737000+00:00",
+    "status": "CREATE_COMPLETE",
+    "outputs": [
+      {
+        "OutputKey": "Group",
+        "OutputValue": "arn:aws:elasticloadbalancing:eu-north-1:000000000000:targetgroup/project-name-3/10234aa66fd6935e2b"
+      },
+      {
+        "OutputKey": "PoolName",
+        "OutputValue": "iac-summary-20261219110907-Pool-9Nyv4xxClokC"
+      },
+      {
+        "OutputKey": "Alarm",
+        "OutputValue": "iac-summary-20261219110907-Requests-Wu1qwEdGfRZy"
+      },
+      {
+        "OutputKey": "Host",
+        "OutputValue": "project-name-4.eu-north-1.elb.amazonaws.com"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "timestamp": 1797678329625,
+      "message": "{\"source\":\"S3 manifest import\",\"dataset\":\"seeded\",\"tool\":\"checkov\",\"started_utc\":\"2026-12-18T20:48:07.931337+00:00\",\"seconds\":5.18,\"exit_code\":0,\"files\":30,\"findings\":284}",
+      "ingestionTime": 1797678331241
+    },
+    {
+      "timestamp": 1797678329625,
+      "message": "{\"source\":\"S3 manifest import\",\"dataset\":\"seeded\",\"tool\":\"kics\",\"started_utc\":\"2026-12-18T20:48:13.126752+00:00\",\"seconds\":50.14,\"exit_code\":0,\"files\":30,\"findings\":225}",
+      "ingestionTime": 1797678331241
+    },
+    {
+      "timestamp": 1797678329625,
+      "message": "{\"source\":\"S3 manifest import\",\"dataset\":\"real\",\"tool\":\"checkov\",\"started_utc\":\"2026-12-18T20:49:36.879412+00:00\",\"seconds\":12.2,\"exit_code\":0,\"files\":474,\"findings\":1125}",
+      "ingestionTime": 1797678331241
+    },
+    {
+      "timestamp": 1797678329625,
+      "message": "{\"source\":\"S3 manifest import\",\"dataset\":\"real\",\"tool\":\"kics\",\"started_utc\":\"2026-12-18T20:49:49.161868+00:00\",\"seconds\":55.33,\"exit_code\":0,\"files\":474,\"findings\":2119}",
+      "ingestionTime": 1797678331241
+    }
+  ]
+}

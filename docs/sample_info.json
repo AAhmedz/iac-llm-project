@@ -1,0 +1,10 @@
+{
+ "seed": 42,
+ "frame": 75145,
+ "candidates": 600,
+ "selected": 120,
+ "skipped": {
+  "size outside 300-12,000 bytes": 17,
+  "duplicate content": 1
+ }
+}

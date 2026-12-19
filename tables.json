@@ -1,0 +1,54 @@
+{
+  "terrads/modules/part-000.parquet": {
+    "rows": 250000,
+    "sha256": "ec1f8eaff0679da82661413142dd8a88f97c4797bd9668cbc27b0c35987cf136"
+  },
+  "terrads/modules/part-001.parquet": {
+    "rows": 144004,
+    "sha256": "bdf9c0ea915f8def15429da8b42dc07008ba3f4483528a818d2a0ae14d19f458"
+  },
+  "terrads/repositories/part-000.parquet": {
+    "rows": 82749,
+    "sha256": "bf5da810e30dfa4cd85237aaade5981c82031518610ebc497e4698435c510c11"
+  },
+  "terrads/resources/part-000.parquet": {
+    "rows": 250000,
+    "sha256": "da776ab9035a5709c9ca871211aa113970e39d4b92100eb386fab317325af1c5"
+  },
+  "terrads/resources/part-001.parquet": {
+    "rows": 250000,
+    "sha256": "6a05aa8cd419cb8aa50cd8130505606ed02ad7352c05bb8448c4af3b5b09e684"
+  },
+  "terrads/resources/part-002.parquet": {
+    "rows": 250000,
+    "sha256": "525fb11a00de9139675a0c276e6e334b48d2c9a41cc2fead071ae002f851257f"
+  },
+  "terrads/resources/part-003.parquet": {
+    "rows": 250000,
+    "sha256": "505b466bea240f39bafaa9c8b14bf7c77cdb7aca37c6a17b54225538ba9bbe06"
+  },
+  "terrads/resources/part-004.parquet": {
+    "rows": 250000,
+    "sha256": "1a5200aecdc9977aee3677dcd965eb632b1648c4d8acbcd9bb42d9fac0a8a2c2"
+  },
+  "terrads/resources/part-005.parquet": {
+    "rows": 250000,
+    "sha256": "15a3a6f47dbb97c7b2abe76207eb63f7b6166c44dd18666cef3249c32af061a4"
+  },
+  "terrads/resources/part-006.parquet": {
+    "rows": 250000,
+    "sha256": "f4cdd51df51cd982cda2f851865a4ec1d0f709bfdfbfae09e2e5d3c427118724"
+  },
+  "terrads/resources/part-007.parquet": {
+    "rows": 250000,
+    "sha256": "ebbf75d34ff9c7fa19528eb369f3044ceb616254e61d5a74e6d72281e1150198"
+  },
+  "terrads/resources/part-008.parquet": {
+    "rows": 250000,
+    "sha256": "4324a280fbf5634a2b96ecf05de49de88f9772a083943b554c2f59a239b638c7"
+  },
+  "terrads/resources/part-009.parquet": {
+    "rows": 247629,
+    "sha256": "2e88a63aef30493eae6416c99ea3e7b589c1a534d2069690c199932cbe6fce49"
+  }
+}

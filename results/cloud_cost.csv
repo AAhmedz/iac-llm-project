@@ -1,0 +1,10 @@
+scope,seconds,verified,allocated_usd,usd_per_verified
+Original scans,122.85,,0.000737100,
+coder05 One shot,53.504438,1,0.000321027,0.000321027
+coder05 Feedback,159.574795,2,0.000957449,0.000478724
+coder15 One shot,54.64512,13,0.000327871,0.000025221
+coder15 Feedback,161.5244,15,0.000969146,0.000064610
+Original scans plus six verification batches,443.949195,,0.002663695,
+Read and parse with 1 worker(s),0.246169,,0.000001477,
+Read and parse with 2 worker(s),0.079927,,0.000000480,
+Read and parse with 4 worker(s),0.056651,,0.000000340,

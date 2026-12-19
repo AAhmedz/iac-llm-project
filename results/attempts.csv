@@ -1,0 +1,144 @@
+module,model,round,issue,target,parsed,resource_set,target_removed,both_removed,new,verified,feedback
+seeded_01,coder05,1,unencrypted_database,CKV_AWS_74,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_02,coder05,1,open_ssh,CKV_AZURE_10,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_03,coder05,1,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_04,coder05,1,public_database,CKV_AWS_17,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_05,coder05,1,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_06,coder05,1,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_07,coder05,1,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_08,coder05,1,open_ssh,381c3f2a-ef6f-4eff-99f7-b169cda3422c,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_09,coder05,1,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_10,coder05,1,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_11,coder05,1,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_12,coder05,1,public_database,CKV_AWS_17,True,True,True,True,0,True,
+seeded_13,coder05,1,public_database,CKV_AWS_87,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_14,coder05,1,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_15,coder05,1,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_16,coder05,1,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_17,coder05,1,public_bucket,CKV_AWS_70,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_18,coder05,1,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_19,coder05,1,unencrypted_database,CKV_AWS_64,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_20,coder05,1,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder05,1,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder05,1,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_23,coder05,1,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_24,coder05,1,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder05,1,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder05,1,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_28,coder05,1,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_29,coder05,1,public_bucket,CKV2_AZURE_47,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_30,coder05,1,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_01,coder05,2,unencrypted_database,CKV_AWS_74,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_02,coder05,2,open_ssh,CKV_AZURE_10,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_03,coder05,2,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_04,coder05,2,public_database,CKV_AWS_17,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_05,coder05,2,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_06,coder05,2,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_07,coder05,2,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_08,coder05,2,open_ssh,381c3f2a-ef6f-4eff-99f7-b169cda3422c,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_09,coder05,2,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_10,coder05,2,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_11,coder05,2,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_13,coder05,2,public_database,CKV_AWS_87,True,True,True,True,0,True,
+seeded_14,coder05,2,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_15,coder05,2,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_16,coder05,2,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_17,coder05,2,public_bucket,CKV_AWS_70,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_18,coder05,2,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_19,coder05,2,unencrypted_database,CKV_AWS_64,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_20,coder05,2,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder05,2,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder05,2,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_23,coder05,2,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_24,coder05,2,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder05,2,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder05,2,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_28,coder05,2,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_29,coder05,2,public_bucket,CKV2_AZURE_47,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_30,coder05,2,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_01,coder05,3,unencrypted_database,CKV_AWS_74,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_02,coder05,3,open_ssh,CKV_AZURE_10,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_03,coder05,3,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_04,coder05,3,public_database,CKV_AWS_17,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_05,coder05,3,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_06,coder05,3,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_07,coder05,3,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_08,coder05,3,open_ssh,381c3f2a-ef6f-4eff-99f7-b169cda3422c,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_09,coder05,3,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_10,coder05,3,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_11,coder05,3,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_14,coder05,3,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_15,coder05,3,unencrypted_database,CKV_AWS_16,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_16,coder05,3,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_17,coder05,3,public_bucket,CKV_AWS_70,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_18,coder05,3,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_19,coder05,3,unencrypted_database,CKV_AWS_64,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_20,coder05,3,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder05,3,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder05,3,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_23,coder05,3,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_24,coder05,3,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder05,3,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder05,3,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_28,coder05,3,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_29,coder05,3,public_bucket,CKV2_AZURE_47,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_30,coder05,3,unencrypted_disk,CKV_AWS_3,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_01,coder15,1,unencrypted_database,CKV_AWS_74,True,True,True,True,0,True,
+seeded_02,coder15,1,open_ssh,CKV_AZURE_10,True,True,True,False,1,False,A scanner still reports open_ssh. Change the insecure setting. New scanner checks triggered: kics 594c198b-4d79-41b8-9b36-fde13348b619
+seeded_03,coder15,1,open_ssh,CKV_AWS_24,True,True,True,True,1,False,New scanner checks triggered: kics 92fe237e-074c-4262-81a4-2077acb928c1
+seeded_04,coder15,1,public_database,CKV_AWS_17,True,True,True,True,0,True,
+seeded_05,coder15,1,unencrypted_disk,CKV_AWS_8,True,True,True,True,0,True,
+seeded_06,coder15,1,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_07,coder15,1,wildcard_iam,CKV2_AWS_40,True,True,True,True,0,True,
+seeded_08,coder15,1,open_ssh,381c3f2a-ef6f-4eff-99f7-b169cda3422c,True,True,True,True,0,True,
+seeded_09,coder15,1,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_10,coder15,1,unencrypted_database,CKV_AWS_16,True,True,True,True,0,True,
+seeded_11,coder15,1,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_12,coder15,1,public_database,CKV_AWS_17,True,True,True,True,0,True,
+seeded_13,coder15,1,public_database,CKV_AWS_87,True,True,True,True,0,True,
+seeded_14,coder15,1,unencrypted_disk,CKV_AWS_3,True,True,True,True,0,True,
+seeded_15,coder15,1,unencrypted_database,CKV_AWS_16,True,True,True,True,0,True,
+seeded_16,coder15,1,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_17,coder15,1,public_bucket,CKV_AWS_70,True,True,True,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_18,coder15,1,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_19,coder15,1,unencrypted_database,CKV_AWS_64,True,True,True,True,0,True,
+seeded_20,coder15,1,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder15,1,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder15,1,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_23,coder15,1,public_bucket,CKV_AWS_20,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_24,coder15,1,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder15,1,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder15,1,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_28,coder15,1,public_bucket,CKV_AWS_20,True,True,True,True,0,True,
+seeded_29,coder15,1,public_bucket,CKV2_AZURE_47,True,True,True,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_30,coder15,1,unencrypted_disk,CKV_AWS_3,True,True,True,True,0,True,
+seeded_02,coder15,2,open_ssh,CKV_AZURE_10,True,True,True,False,1,False,A scanner still reports open_ssh. Change the insecure setting. New scanner checks triggered: kics 594c198b-4d79-41b8-9b36-fde13348b619
+seeded_03,coder15,2,open_ssh,CKV_AWS_24,True,True,True,True,1,False,New scanner checks triggered: kics 92fe237e-074c-4262-81a4-2077acb928c1
+seeded_06,coder15,2,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_09,coder15,2,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_11,coder15,2,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_16,coder15,2,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_17,coder15,2,public_bucket,CKV_AWS_70,True,True,True,True,0,True,
+seeded_18,coder15,2,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_20,coder15,2,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder15,2,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder15,2,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_23,coder15,2,public_bucket,CKV_AWS_20,True,True,True,True,0,True,
+seeded_24,coder15,2,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder15,2,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder15,2,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_29,coder15,2,public_bucket,CKV2_AZURE_47,True,True,True,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_02,coder15,3,open_ssh,CKV_AZURE_10,True,True,True,False,1,False,A scanner still reports open_ssh. Change the insecure setting. New scanner checks triggered: kics 594c198b-4d79-41b8-9b36-fde13348b619
+seeded_03,coder15,3,open_ssh,CKV_AWS_24,True,True,True,True,1,False,New scanner checks triggered: kics 92fe237e-074c-4262-81a4-2077acb928c1
+seeded_06,coder15,3,wildcard_iam,CKV2_AWS_40,False,False,False,False,0,False,Invalid HCL. Return parseable Terraform only. Restore the original resource types and identifiers.
+seeded_09,coder15,3,open_ssh,CKV_AWS_24,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_11,coder15,3,wildcard_iam,CKV_AZURE_39,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_16,coder15,3,public_database,CKV_GCP_60,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_18,coder15,3,open_ssh,CKV_GCP_2,True,True,False,False,0,False,A scanner still reports open_ssh. Change the insecure setting.
+seeded_20,coder15,3,public_bucket,CKV_GCP_28,True,True,False,False,0,False,A scanner still reports public_bucket. Change the insecure setting.
+seeded_21,coder15,3,unencrypted_database,CKV_AWS_96,True,True,False,False,0,False,A scanner still reports unencrypted_database. Change the insecure setting.
+seeded_22,coder15,3,public_database,CKV_AZURE_11,True,True,False,False,0,False,A scanner still reports public_database. Change the insecure setting.
+seeded_24,coder15,3,unencrypted_disk,CKV_AWS_8,True,True,False,False,0,False,A scanner still reports unencrypted_disk. Change the insecure setting.
+seeded_25,coder15,3,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_26,coder15,3,wildcard_iam,CKV2_AWS_40,True,True,False,False,0,False,A scanner still reports wildcard_iam. Change the insecure setting.
+seeded_29,coder15,3,public_bucket,CKV2_AZURE_47,True,True,True,False,0,False,A scanner still reports public_bucket. Change the insecure setting.

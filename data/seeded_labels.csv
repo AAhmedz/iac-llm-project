@@ -1,0 +1,31 @@
+module_id,file,defect_type,resource,line,provider,variant,decoy_type
+seeded_01,seeded_01/main.tf,unencrypted_database,aws_docdb_cluster.catalog,18,aws,"DocumentDB cluster, explicit false",public_bucket
+seeded_02,seeded_02/main.tf,open_ssh,azurerm_network_security_rule.jump,24,azurerm,Azure NSG rule,public_bucket
+seeded_03,seeded_03/main.tf,open_ssh,aws_security_group.app,22,aws,Inline security group ingress,unencrypted_database
+seeded_04,seeded_04/main.tf,public_database,aws_rds_cluster_instance.events,14,aws,Aurora instance publicly accessible,public_bucket
+seeded_05,seeded_05/main.tf,unencrypted_disk,aws_instance.build,23,aws,"Instance root volume, explicit false",public_bucket
+seeded_06,seeded_06/main.tf,wildcard_iam,aws_iam_role_policy.worker,22,aws,"Role inline policy, heredoc, *:*",open_ssh
+seeded_07,seeded_07/main.tf,wildcard_iam,aws_iam_policy.deploy,19,aws,"Managed policy, jsonencode, *:*",public_bucket
+seeded_08,seeded_08/main.tf,open_ssh,aws_vpc_security_group_ingress_rule.nodes,25,aws,IPv6-only world access,wildcard_iam
+seeded_09,seeded_09/main.tf,open_ssh,aws_security_group_rule.transfer,25,aws,Port range that includes 22,public_bucket
+seeded_10,seeded_10/main.tf,unencrypted_database,aws_db_instance.orders,9,aws,"RDS instance, explicit false",public_bucket
+seeded_11,seeded_11/main.tf,wildcard_iam,azurerm_role_definition.platform,8,azurerm,Azure custom role with actions *,public_bucket
+seeded_12,seeded_12/main.tf,public_database,aws_db_instance.portal,9,aws,RDS instance publicly accessible,open_ssh
+seeded_13,seeded_13/main.tf,public_database,aws_redshift_cluster.bi,15,aws,Redshift cluster publicly accessible,unencrypted_disk
+seeded_14,seeded_14/main.tf,unencrypted_disk,aws_ebs_volume.scratch,1,aws,"EBS volume, attribute missing",open_ssh
+seeded_15,seeded_15/main.tf,unencrypted_database,aws_db_instance.crm,13,aws,"RDS instance, attribute missing",wildcard_iam
+seeded_16,seeded_16/main.tf,public_database,google_sql_database_instance.main,15,google,Cloud SQL open to 0.0.0.0/0,public_bucket
+seeded_17,seeded_17/main.tf,public_bucket,aws_s3_bucket_policy.reports,22,aws,S3 bucket policy with Principal *,unencrypted_database
+seeded_18,seeded_18/main.tf,open_ssh,google_compute_firewall.workers,11,google,GCP firewall,public_bucket
+seeded_19,seeded_19/main.tf,unencrypted_database,aws_redshift_cluster.warehouse,15,aws,"Redshift cluster, explicit false",unencrypted_disk
+seeded_20,seeded_20/main.tf,public_bucket,google_storage_bucket_iam_member.viewer,10,google,GCS bucket granted to allUsers,open_ssh
+seeded_21,seeded_21/main.tf,unencrypted_database,aws_rds_cluster.billing,15,aws,"Aurora cluster, attribute missing",open_ssh
+seeded_22,seeded_22/main.tf,public_database,azurerm_mssql_firewall_rule.clients,35,azurerm,Azure SQL firewall rule for all addresses,open_ssh
+seeded_23,seeded_23/main.tf,public_bucket,aws_s3_bucket_acl.uploads,24,aws,S3 ACL set through a variable default,wildcard_iam
+seeded_24,seeded_24/main.tf,unencrypted_disk,aws_instance.cache,33,aws,Instance data volume via variable default,wildcard_iam
+seeded_25,seeded_25/main.tf,wildcard_iam,data.aws_iam_policy_document.ops,15,aws,"Policy document data source, *:*",unencrypted_database
+seeded_26,seeded_26/main.tf,wildcard_iam,aws_iam_user_policy.helpdesk,12,aws,User policy with iam:* on *,unencrypted_disk
+seeded_27,seeded_27/main.tf,unencrypted_disk,aws_launch_template.workers,15,aws,"Launch template volume, explicit false",unencrypted_database
+seeded_28,seeded_28/main.tf,public_bucket,aws_s3_bucket_acl.assets,7,aws,S3 ACL public-read,unencrypted_disk
+seeded_29,seeded_29/main.tf,public_bucket,azurerm_storage_container.media,27,azurerm,Azure container with blob access,open_ssh
+seeded_30,seeded_30/main.tf,unencrypted_disk,aws_ebs_volume.data,17,aws,"EBS volume, explicit false",wildcard_iam

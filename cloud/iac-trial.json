@@ -1,0 +1,224 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Parameters": {
+    "Vpc": {
+      "Type": "AWS::EC2::VPC::Id"
+    },
+    "PublicSubnets": {
+      "Type": "List<AWS::EC2::Subnet::Id>",
+      "Description": "Two public subnets in different AZs for the load balancer"
+    },
+    "PrivateSubnets": {
+      "Type": "List<AWS::EC2::Subnet::Id>",
+      "Description": "Two private subnets in different AZs for the workers"
+    },
+    "BalancerSecurityGroup": {
+      "Type": "AWS::EC2::SecurityGroup::Id",
+      "Description": "Allows HTTP 80 from one approved client IP"
+    },
+    "WorkerSecurityGroup": {
+      "Type": "AWS::EC2::SecurityGroup::Id",
+      "Description": "Allows 8501 from the balancer group only"
+    },
+    "WorkerAmi": {
+      "Type": "AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>",
+      "Default": "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64"
+    }
+  },
+  "Resources": {
+    "Template": {
+      "Type": "AWS::EC2::LaunchTemplate",
+      "Properties": {
+        "LaunchTemplateData": {
+          "ImageId": {
+            "Ref": "WorkerAmi"
+          },
+          "InstanceType": "t3.micro",
+          "CreditSpecification": {
+            "CpuCredits": "standard"
+          },
+          "MetadataOptions": {
+            "HttpTokens": "required"
+          },
+          "NetworkInterfaces": [
+            {
+              "DeviceIndex": 0,
+              "AssociatePublicIpAddress": false,
+              "Groups": [
+                {
+                  "Ref": "WorkerSecurityGroup"
+                }
+              ]
+            }
+          ],
+          "BlockDeviceMappings": [
+            {
+              "DeviceName": "/dev/xvda",
+              "Ebs": {
+                "VolumeType": "gp3",
+                "VolumeSize": 8,
+                "DeleteOnTermination": true,
+                "Encrypted": true
+              }
+            }
+          ],
+          "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQppbnN0YWxsIC1kIC1tIDc1NSAvb3B0L3N1bW1hcnkKY2QgL29wdC9zdW1tYXJ5CmNhdCA+c2VydmVyLnB5IDw8J0FQUCcKZnJvbSBodHRwLnNlcnZlciBpbXBvcnQgQmFzZUhUVFBSZXF1ZXN0SGFuZGxlcixUaHJlYWRpbmdIVFRQU2VydmVyCmltcG9ydCBqc29uLHNvY2tldApyZXBvcnQ9eydydW4nOiAnMjAyNjEyMTgtMjA0OCcsICdhbGVydHMnOiB7J2NoZWNrb3YnOiAxNDA5LCAna2ljcyc6IDIzNDR9LCAnZmVlZGJhY2tfdmVyaWZpZWQnOiB7J2NvZGVyMDUnOiAyLCAnY29kZXIxNSc6IDE1fX0KcmVwb3J0Wyd3b3JrZXInXT1zb2NrZXQuZ2V0aG9zdG5hbWUoKQpjbGFzcyBIYW5kbGVyKEJhc2VIVFRQUmVxdWVzdEhhbmRsZXIpOgogICAgZGVmIGRvX0dFVChzZWxmKToKICAgICAgICBpZiBzZWxmLnBhdGggbm90IGluICgnL2hlYWx0aCcsJy9zdW1tYXJ5Jyk6CiAgICAgICAgICAgIHJldHVybiBzZWxmLnNlbmRfZXJyb3IoNDA0KQogICAgICAgIGJvZHk9anNvbi5kdW1wcyhyZXBvcnQgaWYgc2VsZi5wYXRoPT0nL3N1bW1hcnknIGVsc2Ugeydvayc6VHJ1ZX0pLmVuY29kZSgpCiAgICAgICAgc2VsZi5zZW5kX3Jlc3BvbnNlKDIwMCkKICAgICAgICBzZWxmLnNlbmRfaGVhZGVyKCdDb250ZW50LVR5cGUnLCdhcHBsaWNhdGlvbi9qc29uJykKICAgICAgICBzZWxmLnNlbmRfaGVhZGVyKCdDb250ZW50LUxlbmd0aCcsc3RyKGxlbihib2R5KSkpCiAgICAgICAgc2VsZi5lbmRfaGVhZGVycygpCiAgICAgICAgc2VsZi53ZmlsZS53cml0ZShib2R5KQpUaHJlYWRpbmdIVFRQU2VydmVyKCgnJyw4NTAxKSxIYW5kbGVyKS5zZXJ2ZV9mb3JldmVyKCkKQVBQCmNobW9kIDY0NCBzZXJ2ZXIucHkKc3lzdGVtZC1ydW4gLS11bml0PXN1bW1hcnkgLS11aWQ9bm9ib2R5IC0tcHJvcGVydHk9UmVzdGFydD1vbi1mYWlsdXJlIC91c3IvYmluL3B5dGhvbjMgL29wdC9zdW1tYXJ5L3NlcnZlci5weQo="
+        }
+      }
+    },
+    "Balancer": {
+      "Type": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+      "Properties": {
+        "Type": "application",
+        "Scheme": "internet-facing",
+        "Subnets": {
+          "Ref": "PublicSubnets"
+        },
+        "SecurityGroups": [
+          {
+            "Ref": "BalancerSecurityGroup"
+          }
+        ]
+      }
+    },
+    "Targets": {
+      "Type": "AWS::ElasticLoadBalancingV2::TargetGroup",
+      "Properties": {
+        "VpcId": {
+          "Ref": "Vpc"
+        },
+        "Protocol": "HTTP",
+        "Port": 8501,
+        "HealthCheckPath": "/health",
+        "HealthyThresholdCount": 2,
+        "HealthCheckIntervalSeconds": 10,
+        "HealthCheckTimeoutSeconds": 5,
+        "TargetGroupAttributes": [
+          {
+            "Key": "deregistration_delay.timeout_seconds",
+            "Value": "10"
+          }
+        ]
+      }
+    },
+    "Listener": {
+      "Type": "AWS::ElasticLoadBalancingV2::Listener",
+      "Properties": {
+        "LoadBalancerArn": {
+          "Ref": "Balancer"
+        },
+        "Protocol": "HTTP",
+        "Port": 80,
+        "DefaultActions": [
+          {
+            "Type": "forward",
+            "TargetGroupArn": {
+              "Ref": "Targets"
+            }
+          }
+        ]
+      }
+    },
+    "Pool": {
+      "Type": "AWS::AutoScaling::AutoScalingGroup",
+      "Properties": {
+        "MinSize": "1",
+        "MaxSize": "2",
+        "DesiredCapacity": "1",
+        "DefaultInstanceWarmup": 30,
+        "HealthCheckType": "ELB",
+        "HealthCheckGracePeriod": 180,
+        "TargetGroupARNs": [
+          {
+            "Ref": "Targets"
+          }
+        ],
+        "VPCZoneIdentifier": {
+          "Ref": "PrivateSubnets"
+        },
+        "LaunchTemplate": {
+          "LaunchTemplateId": {
+            "Ref": "Template"
+          },
+          "Version": {
+            "Fn::GetAtt": [
+              "Template",
+              "LatestVersionNumber"
+            ]
+          }
+        }
+      },
+      "DependsOn": "Listener"
+    },
+    "ScaleOut": {
+      "Type": "AWS::AutoScaling::ScalingPolicy",
+      "Properties": {
+        "AutoScalingGroupName": {
+          "Ref": "Pool"
+        },
+        "PolicyType": "StepScaling",
+        "AdjustmentType": "ChangeInCapacity",
+        "StepAdjustments": [
+          {
+            "MetricIntervalLowerBound": 0,
+            "ScalingAdjustment": 1
+          }
+        ]
+      }
+    },
+    "Requests": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "Properties": {
+        "MetricName": "RequestCount",
+        "Namespace": "AWS/ApplicationELB",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": {
+              "Fn::GetAtt": [
+                "Balancer",
+                "LoadBalancerFullName"
+              ]
+            }
+          }
+        ],
+        "EvaluationPeriods": 1,
+        "Statistic": "Sum",
+        "Period": 60,
+        "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+        "Threshold": 10,
+        "TreatMissingData": "notBreaching",
+        "AlarmActions": [
+          {
+            "Ref": "ScaleOut"
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "Host": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Balancer",
+          "DNSName"
+        ]
+      }
+    },
+    "PoolName": {
+      "Value": {
+        "Ref": "Pool"
+      }
+    },
+    "Alarm": {
+      "Value": {
+        "Ref": "Requests"
+      }
+    },
+    "Group": {
+      "Value": {
+        "Ref": "Targets"
+      }
+    }
+  }
+}

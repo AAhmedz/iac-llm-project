@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "question": "How many alerts are there?",
+  "sql": "SELECT COUNT(*) FROM findings",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 2,
+  "question": "How many distinct modules appear?",
+  "sql": "SELECT COUNT(DISTINCT module_id) FROM findings",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 3,
+  "question": "Count alerts by scanner.",
+  "sql": "SELECT tool, COUNT(*) AS alert_count\nFROM findings\nWHERE dataset = 'real' OR dataset = 'seeded'\nGROUP BY tool;",
+  "correct": true,
+  "rows": 2,
+  "error": ""
+ },
+ {
+  "id": 4,
+  "question": "How many real alerts did KICS report?",
+  "sql": "SELECT COUNT(*) FROM findings WHERE dataset = 'real' AND tool = 'kics'",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 5,
+  "question": "How many seeded alerts did Checkov report?",
+  "sql": "SELECT COUNT(*) FROM findings WHERE dataset = 'seeded' AND tool = 'checkov';",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 6,
+  "question": "Which real modules had a public storage bucket alert?",
+  "sql": "SELECT module_id FROM findings WHERE dataset = 'real' AND severity = 'public_bucket';",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 7,
+  "question": "Count high severity alerts per scanner.",
+  "sql": "SELECT tool, COUNT(*) AS high_severity_count\nFROM findings\nWHERE severity = 'high'\nGROUP BY tool;",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 8,
+  "question": "How many different KICS checks triggered?",
+  "sql": "SELECT COUNT(DISTINCT check_id) FROM findings WHERE tool = 'kics'",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 9,
+  "question": "Which seeded modules had an open SSH alert?",
+  "sql": "SELECT module_id FROM findings WHERE dataset = 'seeded' AND tool = 'kics' AND check_id = 'open_ssh' AND severity = 'high';",
+  "correct": false,
+  "rows": 0,
+  "error": ""
+ },
+ {
+  "id": 10,
+  "question": "Count real alerts by known defect type, excluding null types.",
+  "sql": "SELECT \n    defect_type, \n    COUNT(*) \nFROM \n    findings \nWHERE \n    dataset = 'real' \n    AND severity IS NOT NULL \n    AND defect_type IS NOT NULL \nGROUP BY \n    defect_type;",
+  "correct": false,
+  "rows": 6,
+  "error": ""
+ },
+ {
+  "id": 11,
+  "question": "How many alerts have no recorded severity?",
+  "sql": "SELECT COUNT(*) FROM findings WHERE severity IS NULL",
+  "correct": true,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 12,
+  "question": "Which modules have alerts from both tools?",
+  "sql": "SELECT DISTINCT module_id \nFROM findings \nWHERE tool IN ('checkov', 'kics') \nAND severity IS NOT NULL;",
+  "correct": false,
+  "rows": 150,
+  "error": ""
+ },
+ {
+  "id": 13,
+  "question": "Count alerts by dataset and tool.",
+  "sql": "SELECT dataset, tool, COUNT(*) AS alert_count\nFROM findings\nGROUP BY dataset, tool;",
+  "correct": true,
+  "rows": 4,
+  "error": ""
+ },
+ {
+  "id": 14,
+  "question": "How many seeded alerts involve wildcard IAM permissions?",
+  "sql": "SELECT COUNT(*) FROM findings WHERE dataset = 'seeded' AND tool = 'kics' AND check_id = 'wildcard_iam' AND severity IS NOT NULL;",
+  "correct": false,
+  "rows": 1,
+  "error": ""
+ },
+ {
+  "id": 15,
+  "question": "Count real modules with an unencrypted disk alert.",
+  "sql": "SELECT COUNT(*) FROM findings WHERE dataset = 'real' AND tool = 'kics' AND check_id = 'unencrypted_disk';",
+  "correct": false,
+  "rows": 1,
+  "error": ""
+ }
+]

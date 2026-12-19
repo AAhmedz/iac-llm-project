@@ -1,0 +1,95 @@
+{
+  "initial": {
+    "AlarmName": "iac-summary-20261219110907-Requests-Wu1qwEdGfRZy",
+    "AlarmArn": "arn:aws:cloudwatch:eu-north-1:000000000000:alarm:iac-summary-20261219110907-Requests-Wu1qwEdGfRZy",
+    "AlarmConfigurationUpdatedTimestamp": "2026-12-19T11:11:52.200000+00:00",
+    "ActionsEnabled": true,
+    "OKActions": [],
+    "AlarmActions": [
+      "arn:aws:autoscaling:eu-north-1:000000000000:scalingPolicy:1ff340cd-ad2c-4c42-a733-06fb65a6dfb7:autoScalingGroupName/iac-summary-20261219110907-Pool-9Nyv4xxClokC:policyName/iac-summary-20261219110907-ScaleOut-i0t44WvEpLNg"
+    ],
+    "InsufficientDataActions": [],
+    "StateValue": "OK",
+    "StateReason": "Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].",
+    "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-19T11:12:46.910+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":10.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-19T11:09:00.000+0000\"}]}",
+    "StateUpdatedTimestamp": "2026-12-19T11:12:46.912000+00:00",
+    "MetricName": "RequestCount",
+    "Namespace": "AWS/ApplicationELB",
+    "Statistic": "Sum",
+    "Dimensions": [
+      {
+        "Name": "LoadBalancer",
+        "Value": "app/project-name-5/fe55f52df3354bf2"
+      }
+    ],
+    "Period": 60,
+    "EvaluationPeriods": 1,
+    "Threshold": 10.0,
+    "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+    "TreatMissingData": "notBreaching",
+    "StateTransitionedTimestamp": "2026-12-19T11:12:46.912000+00:00"
+  },
+  "adjusted": {
+    "AlarmName": "iac-summary-20261219110907-Requests-Wu1qwEdGfRZy",
+    "AlarmActions": [
+      "arn:aws:autoscaling:eu-north-1:000000000000:scalingPolicy:1ff340cd-ad2c-4c42-a733-06fb65a6dfb7:autoScalingGroupName/iac-summary-20261219110907-Pool-9Nyv4xxClokC:policyName/iac-summary-20261219110907-ScaleOut-i0t44WvEpLNg"
+    ],
+    "MetricName": "RequestCount",
+    "Namespace": "AWS/ApplicationELB",
+    "Statistic": "Sum",
+    "Dimensions": [
+      {
+        "Name": "LoadBalancer",
+        "Value": "app/project-name-5/fe55f52df3354bf2"
+      }
+    ],
+    "Period": 60,
+    "Threshold": 10.0,
+    "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+    "TreatMissingData": "notBreaching",
+    "EvaluationPeriods": 3,
+    "DatapointsToAlarm": 1
+  },
+  "requests": {
+    "Label": "RequestCount",
+    "Datapoints": [
+      {
+        "Timestamp": "2026-12-19T11:13:00+00:00",
+        "Sum": 51.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-19T11:14:00+00:00",
+        "Sum": 51.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-19T11:15:00+00:00",
+        "Sum": 51.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-19T11:11:00+00:00",
+        "Sum": 5.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-19T11:12:00+00:00",
+        "Sum": 52.0,
+        "Unit": "Count"
+      }
+    ]
+  },
+  "instances": [
+    [
+      "i-redacted0000",
+      "eu-north-1a",
+      "InService"
+    ],
+    [
+      "i-redacted0001",
+      "eu-north-1b",
+      "InService"
+    ]
+  ]
+}

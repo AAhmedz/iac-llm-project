@@ -1,0 +1,64 @@
+[
+  {
+    "file": "real_022/cloudsql.tf",
+    "lines": [
+      18
+    ]
+  },
+  {
+    "file": "real_027/variables.tf",
+    "lines": [
+      10
+    ]
+  },
+  {
+    "file": "real_044/db.tf",
+    "lines": [
+      39
+    ]
+  },
+  {
+    "file": "real_046/main.tf",
+    "lines": [
+      30
+    ]
+  },
+  {
+    "file": "real_066/variables.tf",
+    "lines": [
+      59
+    ]
+  },
+  {
+    "file": "real_072/variables.tf",
+    "lines": [
+      13
+    ]
+  },
+  {
+    "file": "real_081/variables.tf",
+    "lines": [
+      50,
+      56
+    ]
+  },
+  {
+    "file": "real_090/main.tf",
+    "lines": [
+      97,
+      113
+    ]
+  },
+  {
+    "file": "real_099/0_UPDATE-locals.tf",
+    "lines": [
+      11
+    ]
+  },
+  {
+    "file": "real_120/variables.tf",
+    "lines": [
+      40
+    ]
+  }
+]

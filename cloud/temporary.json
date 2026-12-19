@@ -1,0 +1,304 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Parameters": {
+    "Vpc": {
+      "Type": "AWS::EC2::VPC::Id"
+    },
+    "Subnets": {
+      "Type": "List<AWS::EC2::Subnet::Id>",
+      "Description": "Two private subnets in different AZs with S3 and Logs egress"
+    },
+    "Client": {
+      "Type": "AWS::EC2::SecurityGroup::Id"
+    },
+    "Bucket": {
+      "Type": "String"
+    },
+    "Ami": {
+      "Type": "AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>",
+      "Default": "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64"
+    }
+  },
+  "Resources": {
+    "Front": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "VpcId": {
+          "Ref": "Vpc"
+        },
+        "GroupDescription": "Temporary Front",
+        "SecurityGroupIngress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 80,
+            "ToPort": 80,
+            "SourceSecurityGroupId": {
+              "Ref": "Client"
+            }
+          }
+        ]
+      }
+    },
+    "Back": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "VpcId": {
+          "Ref": "Vpc"
+        },
+        "GroupDescription": "Temporary Back",
+        "SecurityGroupIngress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 8501,
+            "ToPort": 8501,
+            "SourceSecurityGroupId": {
+              "Ref": "Front"
+            }
+          }
+        ]
+      }
+    },
+    "Logs": {
+      "Type": "AWS::Logs::LogGroup",
+      "Properties": {
+        "RetentionInDays": 1
+      }
+    },
+    "Reader": {
+      "Type": "AWS::IAM::Role",
+      "Properties": {
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Action": "sts:AssumeRole",
+              "Principal": {
+                "Service": "ec2.amazonaws.com"
+              }
+            }
+          ]
+        },
+        "Policies": [
+          {
+            "PolicyName": "ReadOneTable",
+            "PolicyDocument": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Action": "s3:GetObject",
+                  "Resource": {
+                    "Fn::Sub": "arn:aws:s3:::${Bucket}/results/s1/20261218-2048/findings.csv"
+                  }
+                },
+                {
+                  "Effect": "Allow",
+                  "Action": [
+                    "logs:CreateLogStream",
+                    "logs:PutLogEvents"
+                  ],
+                  "Resource": {
+                    "Fn::GetAtt": [
+                      "Logs",
+                      "Arn"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "Profile": {
+      "Type": "AWS::IAM::InstanceProfile",
+      "Properties": {
+        "Roles": [
+          {
+            "Ref": "Reader"
+          }
+        ]
+      }
+    },
+    "Launch": {
+      "Type": "AWS::EC2::LaunchTemplate",
+      "Properties": {
+        "LaunchTemplateData": {
+          "ImageId": {
+            "Ref": "Ami"
+          },
+          "InstanceType": "t3.micro",
+          "CreditSpecification": {
+            "CpuCredits": "standard"
+          },
+          "IamInstanceProfile": {
+            "Arn": {
+              "Fn::GetAtt": [
+                "Profile",
+                "Arn"
+              ]
+            }
+          },
+          "MetadataOptions": {
+            "HttpTokens": "required"
+          },
+          "SecurityGroupIds": [
+            {
+              "Ref": "Back"
+            }
+          ],
+          "BlockDeviceMappings": [
+            {
+              "DeviceName": "/dev/xvda",
+              "Ebs": {
+                "VolumeType": "gp3",
+                "VolumeSize": 8,
+                "Encrypted": true,
+                "DeleteOnTermination": true
+              }
+            }
+          ],
+          "UserData": {
+            "Fn::Base64": {
+              "Fn::Sub": "#!/bin/bash\nset -eu\nexport AWS_DEFAULT_REGION='${AWS::Region}' AWS_MAX_ATTEMPTS=8\ninstall -d -m 755 /opt/terra\ncd /opt/terra\naws s3 cp 's3://${Bucket}/results/s1/20261218-2048/findings.csv' data.csv\nchmod 644 data.csv\naws logs create-log-stream --log-group-name '${Logs}' --log-stream-name \"$(hostname)\"\ncat > serve.py <<'PY'\n\nimport http.server,csv,collections,json,subprocess,socket,time,threading\nlock=threading.Lock()\ncalls=0\ndef log():\n    global calls\n    while True:\n        time.sleep(30)\n        with lock: count,calls=calls,0\n        event=json.dumps([dict(timestamp=int(time.time()*1000),message='Completed requests in 30 seconds '+str(count))])\n        subprocess.run(['aws','logs','put-log-events','--log-group-name','${Logs}','--log-stream-name',socket.gethostname(),'--log-events',event])\nclass App(http.server.BaseHTTPRequestHandler):\n    def do_GET(self):\n        global calls\n        if self.path not in ['/health','/summary']:return self.send_error(404)\n        result={'status':'ok'}\n        if self.path=='/summary':\n            with open('data.csv') as f:result=dict(collections.Counter(r['tool'] for r in csv.DictReader(f)))\n            with lock:calls+=1\n        self.send_response(200)\n        self.send_header('Content-Type','application/json')\n        self.end_headers()\n        self.wfile.write(json.dumps(result).encode())\nthreading.Thread(target=log,daemon=True).start()\nhttp.server.ThreadingHTTPServer(('0.0.0.0',8501),App).serve_forever()\nPY\nchmod 644 serve.py\nsystemd-run --unit=terra --property=Restart=always --working-directory=/opt/terra --setenv=AWS_DEFAULT_REGION=${AWS::Region} --uid=nobody /usr/bin/python3 /opt/terra/serve.py\n"
+            }
+          }
+        }
+      }
+    },
+    "LB": {
+      "Type": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+      "Properties": {
+        "Scheme": "internal",
+        "Type": "application",
+        "Subnets": {
+          "Ref": "Subnets"
+        },
+        "SecurityGroups": [
+          {
+            "Ref": "Front"
+          }
+        ]
+      }
+    },
+    "Targets": {
+      "Type": "AWS::ElasticLoadBalancingV2::TargetGroup",
+      "Properties": {
+        "VpcId": {
+          "Ref": "Vpc"
+        },
+        "Protocol": "HTTP",
+        "Port": 8501,
+        "HealthCheckPath": "/health",
+        "HealthCheckIntervalSeconds": 15,
+        "HealthyThresholdCount": 2
+      }
+    },
+    "Listener": {
+      "Type": "AWS::ElasticLoadBalancingV2::Listener",
+      "Properties": {
+        "LoadBalancerArn": {
+          "Ref": "LB"
+        },
+        "Port": 80,
+        "Protocol": "HTTP",
+        "DefaultActions": [
+          {
+            "Type": "forward",
+            "TargetGroupArn": {
+              "Ref": "Targets"
+            }
+          }
+        ]
+      }
+    },
+    "Workers": {
+      "Type": "AWS::AutoScaling::AutoScalingGroup",
+      "Properties": {
+        "LaunchTemplate": {
+          "LaunchTemplateId": {
+            "Ref": "Launch"
+          },
+          "Version": {
+            "Fn::GetAtt": [
+              "Launch",
+              "LatestVersionNumber"
+            ]
+          }
+        },
+        "VPCZoneIdentifier": {
+          "Ref": "Subnets"
+        },
+        "MinSize": "1",
+        "DesiredCapacity": "1",
+        "MaxSize": "2",
+        "HealthCheckType": "ELB",
+        "HealthCheckGracePeriod": 240,
+        "TargetGroupARNs": [
+          {
+            "Ref": "Targets"
+          }
+        ]
+      },
+      "DependsOn": "Listener"
+    },
+    "Scale": {
+      "Type": "AWS::AutoScaling::ScalingPolicy",
+      "Properties": {
+        "AutoScalingGroupName": {
+          "Ref": "Workers"
+        },
+        "PolicyType": "TargetTrackingScaling",
+        "TargetTrackingConfiguration": {
+          "PredefinedMetricSpecification": {
+            "PredefinedMetricType": "ALBRequestCountPerTarget",
+            "ResourceLabel": {
+              "Fn::Sub": "${LB.LoadBalancerFullName}/${Targets.TargetGroupFullName}"
+            }
+          },
+          "TargetValue": 100
+        }
+      }
+    },
+    "Errors": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "Properties": {
+        "Namespace": "AWS/ApplicationELB",
+        "MetricName": "HTTPCode_Target_5XX_Count",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": {
+              "Fn::GetAtt": [
+                "LB",
+                "LoadBalancerFullName"
+              ]
+            }
+          }
+        ],
+        "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+        "EvaluationPeriods": 1,
+        "Threshold": 1,
+        "Statistic": "Sum",
+        "Period": 60,
+        "TreatMissingData": "notBreaching"
+      }
+    },
+    "Panel": {
+      "Type": "AWS::CloudWatch::Dashboard",
+      "Properties": {
+        "DashboardBody": {
+          "Fn::Sub": "{\"widgets\": [{\"type\": \"metric\", \"x\": 0, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"region\": \"${AWS::Region}\", \"period\": 300, \"stat\": \"Sum\", \"title\": \"RequestCount\", \"metrics\": [[\"AWS/ApplicationELB\", \"RequestCount\", \"LoadBalancer\", \"${LB.LoadBalancerFullName}\"]]}}, {\"type\": \"metric\", \"x\": 12, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"region\": \"${AWS::Region}\", \"period\": 300, \"stat\": \"Average\", \"title\": \"CPUUtilization\", \"metrics\": [[\"AWS/EC2\", \"CPUUtilization\", \"AutoScalingGroupName\", \"${Workers}\"]]}}]}"
+        }
+      }
+    }
+  },
+  "Outputs": {
+    "InternalEndpoint": {
+      "Value": {
+        "Fn::Sub": "http://${LB.DNSName}/summary"
+      }
+    }
+  }
+}

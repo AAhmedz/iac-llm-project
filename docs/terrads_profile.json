@@ -1,0 +1,114 @@
+{
+ "repositories": {
+  "rows": 82749,
+  "columns": 18,
+  "parquet_mb": 19.0
+ },
+ "modules": {
+  "rows": 394004,
+  "columns": 6,
+  "parquet_mb": 13.0
+ },
+ "resources": {
+  "rows": 2497629,
+  "columns": 6,
+  "parquet_mb": 35.0
+ },
+ "checks": {
+  "managed_vs_data": {
+   "Data": 396901,
+   "Managed": 2100728
+  },
+  "distinct_resource_types": 18868,
+  "distinct_providers": 971,
+  "top_providers": [
+   [
+    "aws",
+    1295183
+   ],
+   [
+    "azurerm",
+    348846
+   ],
+   [
+    "google",
+    207588
+   ],
+   [
+    "random",
+    61437
+   ],
+   [
+    "kubernetes",
+    52417
+   ],
+   [
+    "oci",
+    52348
+   ]
+  ],
+  "top_types": [
+   [
+    "aws_security_group",
+    62224
+   ],
+   [
+    "aws_iam_role_policy_attachment",
+    61558
+   ],
+   [
+    "aws_iam_role",
+    55878
+   ],
+   [
+    "aws_subnet",
+    55871
+   ],
+   [
+    "aws_route_table_association",
+    46316
+   ],
+   [
+    "aws_instance",
+    39764
+   ],
+   [
+    "aws_security_group_rule",
+    39529
+   ],
+   [
+    "null_resource",
+    39276
+   ],
+   [
+    "aws_route_table",
+    34163
+   ],
+   [
+    "aws_iam_policy",
+    30502
+   ]
+  ],
+  "duplicate_resource_rows": 0,
+  "modules_without_resources": 63937,
+  "modules_with_diagnostics": 2605,
+  "orphan_resources": 0,
+  "empty_provider": 30,
+  "repos_missing_description": 32759,
+  "repos_missing_license": 0,
+  "repo_created": [
+   "2010-11-10 03:10:47",
+   "2026-01-31 23:55:39"
+  ],
+  "repo_latest_commit": [
+   "2015-08-04 14:39:58",
+   "2026-02-07 03:55:25"
+  ],
+  "resources_per_module": [
+   7.567036389581509,
+   4.0,
+   27.0,
+   14930
+  ]
+ }
+}

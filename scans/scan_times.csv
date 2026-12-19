@@ -1,0 +1,5 @@
+dataset,tool,seconds,exit_code,files,findings,started_utc
+seeded,checkov,5.18,0,30,284,2026-12-18T20:48:07.931337+00:00
+seeded,kics,50.14,0,30,225,2026-12-18T20:48:13.126752+00:00
+real,checkov,12.2,0,474,1125,2026-12-18T20:49:36.879412+00:00
+real,kics,55.33,0,474,2119,2026-12-18T20:49:49.161868+00:00
