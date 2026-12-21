@@ -1,0 +1,231 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Bonus C3. The project's main stack as code: VPC with public and private
+  subnets in two AZs, internet gateway, S3 gateway endpoint, scanner EC2
+  (t3.small, encrypted gp3, IMDSv2), instance role, and a private encrypted
+  versioned S3 bucket with the raw/processed/results/logs layout.
+
+Parameters:
+  SshCidr:
+    Type: String
+    Description: The one client address allowed to SSH, for example 203.0.113.10/32
+    AllowedPattern: '^(\d{1,3}\.){3}\d{1,3}/32$'
+  KeyName:
+    Type: AWS::EC2::KeyPair::KeyName
+    Default: iac-ec2-key
+  InstanceType:
+    Type: String
+    Default: t3.small
+    AllowedValues: [t3.micro, t3.small, t3.medium]
+  Ami:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64
+
+Resources:
+  # ---------- Network ----------
+  Vpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.20.0.0/16
+      EnableDnsHostnames: true
+      EnableDnsSupport: true
+      Tags: [{ Key: Name, Value: iac-main-vpc }]
+
+  Igw:
+    Type: AWS::EC2::InternetGateway
+    Properties:
+      Tags: [{ Key: Name, Value: iac-main-igw }]
+  IgwAttach:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties: { VpcId: !Ref Vpc, InternetGatewayId: !Ref Igw }
+
+  PublicSubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.0.0/20
+      AvailabilityZone: !Select [0, !GetAZs ""]
+      MapPublicIpOnLaunch: true
+      Tags: [{ Key: Name, Value: iac-main-public-a }]
+  PublicSubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.16.0/20
+      AvailabilityZone: !Select [1, !GetAZs ""]
+      MapPublicIpOnLaunch: true
+      Tags: [{ Key: Name, Value: iac-main-public-b }]
+  PrivateSubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.128.0/20
+      AvailabilityZone: !Select [0, !GetAZs ""]
+      Tags: [{ Key: Name, Value: iac-main-private-a }]
+  PrivateSubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.20.144.0/20
+      AvailabilityZone: !Select [1, !GetAZs ""]
+      Tags: [{ Key: Name, Value: iac-main-private-b }]
+
+  # Public subnets reach the internet through the internet gateway.
+  PublicRoutes:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+      Tags: [{ Key: Name, Value: iac-main-public-rt }]
+  PublicDefault:
+    Type: AWS::EC2::Route
+    DependsOn: IgwAttach
+    Properties: { RouteTableId: !Ref PublicRoutes, DestinationCidrBlock: 0.0.0.0/0, GatewayId: !Ref Igw }
+  PublicA:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: { SubnetId: !Ref PublicSubnetA, RouteTableId: !Ref PublicRoutes }
+  PublicB:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: { SubnetId: !Ref PublicSubnetB, RouteTableId: !Ref PublicRoutes }
+
+  # Private subnets have no internet route; they reach S3 only through the gateway endpoint (no NAT cost).
+  PrivateRoutes:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+      Tags: [{ Key: Name, Value: iac-main-private-rt }]
+  PrivateA:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: { SubnetId: !Ref PrivateSubnetA, RouteTableId: !Ref PrivateRoutes }
+  PrivateB:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: { SubnetId: !Ref PrivateSubnetB, RouteTableId: !Ref PrivateRoutes }
+  S3Endpoint:
+    Type: AWS::EC2::VPCEndpoint
+    Properties:
+      VpcId: !Ref Vpc
+      ServiceName: !Sub com.amazonaws.${AWS::Region}.s3
+      VpcEndpointType: Gateway
+      RouteTableIds: [!Ref PublicRoutes, !Ref PrivateRoutes]
+
+  ScannerSg:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      VpcId: !Ref Vpc
+      GroupDescription: SSH from one client address only
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 22, ToPort: 22, CidrIp: !Ref SshCidr, Description: one approved client }
+      Tags: [{ Key: Name, Value: iac-main-scanner-sg }]
+
+  # ---------- Storage ----------
+  DataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub iac-llm-main-${AWS::AccountId}-${AWS::Region}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+      VersioningConfiguration: { Status: Enabled }
+      OwnershipControls:
+        Rules: [{ ObjectOwnership: BucketOwnerEnforced }]
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-old-versions-and-logs
+            Status: Enabled
+            NoncurrentVersionExpiration: { NoncurrentDays: 30 }
+          - Id: logs-to-infrequent-access
+            Status: Enabled
+            Prefix: logs/
+            Transitions: [{ StorageClass: STANDARD_IA, TransitionInDays: 30 }]
+  DataBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref DataBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource: [!GetAtt DataBucket.Arn, !Sub "${DataBucket.Arn}/*"]
+            Condition: { Bool: { aws:SecureTransport: "false" } }
+
+  # ---------- IAM ----------
+  ScannerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ec2.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: project-prefixes-only
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ListProjectPrefixes
+                Effect: Allow
+                Action: s3:ListBucket
+                Resource: !GetAtt DataBucket.Arn
+                Condition: { StringLike: { s3:prefix: [raw/*, processed/*, results/*, logs/*] } }
+              - Sid: ReadInputs
+                Effect: Allow
+                Action: s3:GetObject
+                Resource: [!Sub "${DataBucket.Arn}/raw/*", !Sub "${DataBucket.Arn}/processed/*", !Sub "${DataBucket.Arn}/results/*"]
+              - Sid: WriteOutputs
+                Effect: Allow
+                Action: s3:PutObject
+                Resource: [!Sub "${DataBucket.Arn}/processed/*", !Sub "${DataBucket.Arn}/results/*", !Sub "${DataBucket.Arn}/logs/*"]
+  ScannerProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties: { Roles: [!Ref ScannerRole] }
+
+  # ---------- Compute ----------
+  ScannerTemplate:
+    Type: AWS::EC2::LaunchTemplate
+    Properties:
+      LaunchTemplateData:
+        MetadataOptions: { HttpTokens: required, HttpEndpoint: enabled }
+        BlockDeviceMappings:
+          - DeviceName: /dev/xvda
+            Ebs: { VolumeSize: 20, VolumeType: gp3, Encrypted: true, DeleteOnTermination: true }
+  Scanner:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref Ami
+      InstanceType: !Ref InstanceType
+      KeyName: !Ref KeyName
+      SubnetId: !Ref PublicSubnetA
+      SecurityGroupIds: [!Ref ScannerSg]
+      IamInstanceProfile: !Ref ScannerProfile
+      LaunchTemplate:
+        LaunchTemplateId: !Ref ScannerTemplate
+        Version: !GetAtt ScannerTemplate.LatestVersionNumber
+      Tags: [{ Key: Name, Value: iac-main-scanner }]
+      UserData:
+        Fn::Base64: !Sub |
+          #!/bin/bash
+          set -euxo pipefail
+          dnf install -y python3.11 python3.11-pip docker git
+          systemctl enable --now docker
+          sudo -u ec2-user python3.11 -m venv /home/ec2-user/scan-venv
+          sudo -u ec2-user /home/ec2-user/scan-venv/bin/pip install --quiet checkov==3.4.15 python-hcl2 boto3 psutil
+          docker pull checkmarx/kics:v2.2.3
+          echo "PROJECT_BUCKET=${DataBucket}" >> /etc/environment
+          /home/ec2-user/scan-venv/bin/checkov --version > /home/ec2-user/setup-done.txt
+
+Outputs:
+  VpcId: { Value: !Ref Vpc }
+  PublicSubnets: { Value: !Join [",", [!Ref PublicSubnetA, !Ref PublicSubnetB]] }
+  PrivateSubnets: { Value: !Join [",", [!Ref PrivateSubnetA, !Ref PrivateSubnetB]] }
+  ScannerInstance: { Value: !Ref Scanner }
+  ScannerPublicIp: { Value: !GetAtt Scanner.PublicIp }
+  Bucket: { Value: !Ref DataBucket }
+  Role: { Value: !Ref ScannerRole }

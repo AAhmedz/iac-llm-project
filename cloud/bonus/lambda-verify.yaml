@@ -1,0 +1,142 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Bonus C2. Lambda that re-checks every EC2 read-and-parse result in S3.
+  Its own IAM role (least privilege) and its own CloudWatch log group.
+
+Parameters:
+  Bucket:
+    Type: String
+    Description: The project bucket that receives the EC2 read-parse results
+  InputsKey:
+    Type: String
+    Default: processed/s1/20261218-2048/inputs/seeded-inputs.zip
+
+Resources:
+  VerifyLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/iac-verify-read-parse
+      RetentionInDays: 7
+
+  VerifyRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: iac-verify-read-parse-role
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: verify-read-parse
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ReadBenchmarkResultsAndInputs
+                Effect: Allow
+                Action: s3:GetObject
+                Resource:
+                  - !Sub arn:aws:s3:::${Bucket}/results/phase2/read-parse-*
+                  - !Sub arn:aws:s3:::${Bucket}/${InputsKey}
+              - Sid: WriteVerdicts
+                Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub arn:aws:s3:::${Bucket}/results/lambda/*
+              - Sid: OwnLogsOnly
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt VerifyLogs.Arn
+
+  VerifyFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: VerifyLogs
+    Properties:
+      FunctionName: iac-verify-read-parse
+      Description: Recomputes SHA-256 of the seeded inputs and checks each EC2 read-parse run.
+      Runtime: python3.12
+      Handler: index.handler
+      Role: !GetAtt VerifyRole.Arn
+      Timeout: 30
+      MemorySize: 256
+      Environment:
+        Variables:
+          INPUTS_KEY: !Ref InputsKey
+          OUT_PREFIX: results/lambda/
+      Code:
+        ZipFile: |
+          """Lambda (bonus C2): independently verify every EC2 read-and-parse result.
+
+          Trigger: S3 ObjectCreated on results/phase2/read-parse-*.json.
+          Work: re-downloads the same seeded inputs from S3, recomputes each file's
+          SHA-256, checks it against what the EC2 run reported for every thread count,
+          and writes a verdict to results/lambda/<run>-verified.json.
+          """
+          import hashlib
+          import io
+          import json
+          import os
+          import urllib.parse
+          import zipfile
+
+          import boto3
+
+          s3 = boto3.client("s3")
+          INPUTS = os.environ.get("INPUTS_KEY", "processed/s1/20261218-2048/inputs/seeded-inputs.zip")
+          OUT_PREFIX = os.environ.get("OUT_PREFIX", "results/lambda/")
+
+
+          def handler(event, context):
+              verdicts = []
+              for record in event.get("Records", []):
+                  bucket = record["s3"]["bucket"]["name"]
+                  key = urllib.parse.unquote_plus(record["s3"]["object"]["key"])
+                  runs = json.loads(s3.get_object(Bucket=bucket, Key=key)["Body"].read())
+                  with zipfile.ZipFile(io.BytesIO(s3.get_object(Bucket=bucket, Key=INPUTS)["Body"].read())) as z:
+                      truth = {}
+                      mismatches = []
+                      for run in runs:
+                          for f in run["files"]:
+                              if f["file"] not in truth:
+                                  truth[f["file"]] = hashlib.sha256(z.read(f["file"])).hexdigest()
+                              if f["sha256"] != truth[f["file"]]:
+                                  mismatches.append({"workers": run["workers"], "file": f["file"]})
+                  verdict = {
+                      "source": f"s3://{bucket}/{key}",
+                      "inputs": f"s3://{bucket}/{INPUTS}",
+                      "thread_counts": [r["workers"] for r in runs],
+                      "seconds": {str(r["workers"]): round(r["seconds"], 3) for r in runs},
+                      "files_checked": len(truth),
+                      "hashes_checked": sum(len(r["files"]) for r in runs),
+                      "mismatches": mismatches,
+                      "verified": not mismatches and len(truth) == 5,
+                      "request_id": context.aws_request_id,
+                  }
+                  name = key.rsplit("/", 1)[-1].removesuffix(".json")
+                  s3.put_object(
+                      Bucket=bucket,
+                      Key=f"{OUT_PREFIX}{name}-verified.json",
+                      Body=json.dumps(verdict, indent=2).encode(),
+                      ServerSideEncryption="AES256",
+                      ContentType="application/json",
+                  )
+                  print(json.dumps(verdict))
+                  verdicts.append(verdict)
+              return {"verified": all(v["verified"] for v in verdicts), "count": len(verdicts)}
+
+  AllowS3Invoke:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref VerifyFunction
+      Action: lambda:InvokeFunction
+      Principal: s3.amazonaws.com
+      SourceArn: !Sub arn:aws:s3:::${Bucket}
+      SourceAccount: !Ref AWS::AccountId
+
+Outputs:
+  FunctionArn:
+    Value: !GetAtt VerifyFunction.Arn
+  LogGroup:
+    Value: !Ref VerifyLogs
