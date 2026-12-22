@@ -17,7 +17,7 @@ For the 1.5B model, 13 of 29 repairs passed automated checks on the first attemp
 
 Big Data: we aggregated 2,497,629 TerraDS resource records. Two local Spark cores averaged 6.49 seconds and pandas 6.73 seconds on the full table (two runs each), a near tie. The 1.5B model's SQL matched 8 of 15 reference answers; the 0.5B model matched none.
 
-AWS: Checkov and KICS ran on an EC2 t3.small in eu-north-1 and stored results in a private S3 bucket. In a separate CloudFormation trial an Application Load Balancer in two Availability Zones served a results summary, and a CloudWatch alarm scaled the Auto Scaling group from one worker to two. The trial stack was deleted after the test.
+AWS: Checkov and KICS ran on an EC2 t3.small in eu-north-1 and stored results in a private S3 bucket. In a separate CloudFormation trial an Application Load Balancer in two Availability Zones served a results summary, and a CloudWatch alarm scaled the Auto Scaling group from one worker to two. The trial stack was deleted after the test. An S3-triggered Lambda re-checks every benchmark result, and a CloudFormation template rebuilds the main stack (`cloud/bonus/`).
 
 ## Repository layout
 
@@ -29,13 +29,14 @@ AWS: Checkov and KICS ran on an EC2 t3.small in eu-north-1 and stored results in
 | `evaluation/` | Scoring (`score.py`), integrity checks (`check.py`), repair rounds, human-review merge, cloud cost and trial verification |
 | `spark/` | pandas versus PySpark benchmark (`bench.py`) |
 | `dashboard/` | Streamlit dashboard with five views |
-| `cloud/` | EC2 S3 benchmark and demo, CloudFormation trial template (`iac-trial.json`, built by `trial.py`), load client, read-only CloudShell checks |
+| `cloud/` | EC2 S3 benchmark and demo, CloudFormation trial template (`iac-trial.json`, built by `trial.py`), load client, read-only CloudShell checks, read-only team policy, SSH address helper |
+| `cloud/bonus/` | Lambda verifier and main-stack CloudFormation template, with deploy commands |
 | `data/` | 30 labeled modules (`seeded/`), labels, rule mapping and the index of the 120 real TerraDS modules |
 | `scans/`, `results/` | Scanner findings, model replies and every result table used in the reports |
 | `docs/` | Architecture diagram (`architecture-aws.png`), pipeline figure, TerraDS profile, sample and redaction notes |
 | `evidence/` | Price snapshot, trial client log and AWS responses (account IDs replaced), input checksums, EC2 package freeze |
 
-Not in the repository: the TerraDS Parquet tables (download from Zenodo, below), the 120 real module sources (`data/sample/`, kept private because they are third-party code with masked secrets), model weights, and console screenshots (in the reports' appendix). AWS account, bucket, instance, VPC, subnet and security-group IDs are replaced by parameters or environment variables.
+Not in the repository: the TerraDS Parquet tables (download from Zenodo, below), the 120 real modules as source files (`data/sample/`; the saved model requests in `results/coder05/detect` and `results/coder15/detect` quote their masked text), model weights, and console screenshots (in the reports' appendix). AWS account, bucket, instance, VPC, subnet and security-group IDs are replaced by parameters or environment variables.
 
 ## Setup
 
@@ -83,8 +84,9 @@ Region eu-north-1 (Stockholm).
 | Service | Configuration |
 | --- | --- |
 | EC2 | t3.small, Amazon Linux 2023, encrypted 20 GiB gp3 volume, instance profile, SSH from one team IP |
-| S3 | Private bucket with `raw/`, `processed/`, `results/`, `logs/`; AES256 on every object; writes use `IfNoneMatch` so results are never overwritten |
-| IAM | Instance role with access to the project prefixes only; no access keys in code |
+| S3 | Private bucket with Block Public Access and versioning on; `raw/` (original TerraDS files), `processed/`, `results/`, `logs/` (exported CloudWatch logs); AES256 on every object; verification writes use `IfNoneMatch` so results are never overwritten |
+| IAM | Instance role with access to the project prefixes only; a separate role for the Lambda; one IAM user per member with `cloud/team-readonly-policy.json`; no access keys |
+| Lambda | `iac-verify-read-parse`, started by S3 for each new `results/phase2/read-parse-*.json` (`cloud/bonus/`) |
 | CloudWatch | Dashboard, status alarm, logs kept seven days |
 | ALB, Auto Scaling, CloudFormation | Trial only: `cloud/iac-trial.json`, two public subnets for the ALB, two private subnets for t3.micro workers, alarm at 10 requests per minute adds one worker |
 
@@ -104,6 +106,8 @@ export PROJECT_BUCKET=<your bucket>
 python cloud/check_batch.py bench  # reads five inputs from S3 at 1, 2 and 4 threads, writes a new result object
 python cloud/demo.py               # shows five stored verification verdicts
 ```
+
+If the laptop's public address changed, run `bash allow-my-ip.sh <address>` in CloudShell first. It moves the SSH rule to that one address.
 
 ### Repair verification rounds
 

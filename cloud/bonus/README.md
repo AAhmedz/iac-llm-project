@@ -33,7 +33,9 @@ aws s3 ls s3://$BUCKET/results/lambda/
 aws logs tail /aws/lambda/iac-verify-read-parse --since 10m
 ```
 
-First run: all six existing `read-parse-*.json` results were checked; each returned `verified: true` (5 files, 15 hashes, no mismatches). One invocation took 182 ms and 93 MB.
+First run: all six existing `read-parse-*.json` results were checked; each returned `verified: true` (5 files, 15 hashes, no mismatches). One invocation took 182 ms and 93 MB. Those six were invoked by hand.
+
+Trigger test on 22 December: `check_batch.py bench` wrote a new result at 18:24:27 UTC and S3 started the function, which wrote `verified: true` at 18:24:29.
 
 ## C3: CloudFormation template for the main stack
 

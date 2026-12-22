@@ -1,0 +1,48 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListProjectBuckets",
+      "Effect": "Allow",
+      "Action": ["s3:ListBucket", "s3:GetBucketLocation", "s3:GetBucketVersioning", "s3:GetEncryptionConfiguration", "s3:GetBucketPublicAccessBlock", "s3:GetBucketNotification"],
+      "Resource": ["arn:aws:s3:::PROJECT_BUCKET", "arn:aws:s3:::iac-llm-main-*"]
+    },
+    {
+      "Sid": "ReadProjectObjects",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": ["arn:aws:s3:::PROJECT_BUCKET/*", "arn:aws:s3:::iac-llm-main-*/*"]
+    },
+    {
+      "Sid": "ReadProjectLogs",
+      "Effect": "Allow",
+      "Action": ["logs:DescribeLogStreams", "logs:GetLogEvents", "logs:FilterLogEvents"],
+      "Resource": ["arn:aws:logs:eu-north-1:*:log-group:/iac-llm/*", "arn:aws:logs:eu-north-1:*:log-group:/aws/lambda/iac-verify-read-parse*"]
+    },
+    {
+      "Sid": "ReadProjectLambda",
+      "Effect": "Allow",
+      "Action": ["lambda:GetFunction", "lambda:GetFunctionConfiguration", "lambda:GetPolicy"],
+      "Resource": "arn:aws:lambda:eu-north-1:*:function:iac-verify-read-parse"
+    },
+    {
+      "Sid": "ViewConsolePagesInStockholm",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:DescribeInstances", "ec2:DescribeInstanceStatus", "ec2:DescribeVolumes", "ec2:DescribeVpcs", "ec2:DescribeSubnets",
+        "ec2:DescribeRouteTables", "ec2:DescribeInternetGateways", "ec2:DescribeSecurityGroups", "ec2:DescribeSecurityGroupRules",
+        "cloudformation:DescribeStacks", "cloudformation:DescribeStackEvents", "cloudformation:DescribeStackResources", "cloudformation:ListStacks", "cloudformation:GetTemplate",
+        "cloudwatch:DescribeAlarms", "cloudwatch:GetDashboard", "cloudwatch:ListDashboards", "cloudwatch:GetMetricData", "cloudwatch:ListMetrics",
+        "logs:DescribeLogGroups", "lambda:ListFunctions"
+      ],
+      "Resource": "*",
+      "Condition": {"StringEquals": {"aws:RequestedRegion": "eu-north-1"}}
+    },
+    {
+      "Sid": "SeeBucketNames",
+      "Effect": "Allow",
+      "Action": "s3:ListAllMyBuckets",
+      "Resource": "*"
+    }
+  ]
+}
